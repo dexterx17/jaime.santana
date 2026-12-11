@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Skills Section
+   ========================================================================== */
+
+.section--competencias {
+  background-color: var(--bg-secondary);
+}
+
+.skills-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .skills-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.skills-category {
+  height: 100%;
+}
+
+.skills-category__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.skills-category__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-primary-light) 0%, var(--accent-secondary-light) 100%);
+  border-radius: var(--radius-lg);
+  color: var(--accent-primary);
+}
+
+.skills-category__icon [data-lucide] {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.skills-category__title {
+  font-size: var(--text-xl);
+  margin: 0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.skills-list li {
+  font-size: var(--text-sm);
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.skills-list li:hover {
+  background-color: var(--accent-primary-light);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.skills-disclaimer {
+  margin-top: var(--space-8);
+  padding: var(--space-4) var(--space-6);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  text-align: center;
+}

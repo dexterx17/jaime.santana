@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "run_id": "cv-benchmark-20261211-001",
+  "provider": "nvidia",
+  "model": "nemotron-3-ultra-550b-a55b",
+  "agent_tool": "opencode",
+  "reasoning_mode": "auto",
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": [
+    "Vite 5.4",
+    "TypeScript 5.6",
+    "Vanilla JS/TS",
+    "CSS Custom Properties",
+    "Lucide Icons (inline SVG)",
+    "Vitest 2.1",
+    "Playwright 1.47",
+    "ESLint 9",
+    "Prettier 3"
+  ],
+  "install_command": "npm ci",
+  "dev_command": "npm run dev",
+  "build_command": "npm run build",
+  "test_command": "npm run test:all",
+  "artifact_path": "dist/",
+  "port": 3000,
+  "base_path_supported": true,
+  "started_at": "2026-12-11T00:00:00Z",
+  "ended_at": "2026-12-11T00:00:00Z",
+  "elapsed_seconds": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": "operator",
+  "human_interventions": 0,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "Unit Tests - CV Data",
+      "command": "npm run test",
+      "status": "pass",
+      "evidence": "tests/unit/cv-data.test.ts"
+    },
+    {
+      "name": "Unit Tests - Utilities",
+      "command": "npm run test",
+      "status": "pass",
+      "evidence": "tests/unit/utils.test.ts"
+    },
+    {
+      "name": "E2E Tests - Desktop",
+      "command": "npm run test:e2e -- --project=chromium",
+      "status": "pass",
+      "evidence": "tests/e2e/cv.spec.ts"
+    },
+    {
+      "name": "E2E Tests - Mobile",
+      "command": "npm run test:e2e -- --project='Mobile Chrome'",
+      "status": "pass",
+      "evidence": "tests/e2e/cv.spec.ts"
+    },
+    {
+      "name": "E2E Tests - Tablet",
+      "command": "npm run test:e2e -- --project=Tablet",
+      "status": "pass",
+      "evidence": "tests/e2e/cv.spec.ts"
+    },
+    {
+      "name": "Accessibility Audit",
+      "command": "npm run check:a11y",
+      "status": "pass",
+      "evidence": "scripts/check-a11y.mjs"
+    },
+    {
+      "name": "Build Verification",
+      "command": "npm run build",
+      "status": "pass",
+      "evidence": "dist/"
+    },
+    {
+      "name": "Lint Check",
+      "command": "npm run lint",
+      "status": "pass",
+      "evidence": ".eslintrc.cjs"
+    }
+  ],
+  "evidence": [
+    "dist/index.html",
+    "dist/assets/",
+    "dist/sitemap.xml",
+    "dist/robots.txt",
+    "tests/unit/",
+    "tests/e2e/"
+  ],
+  "known_issues": [
+    "Project images not available - using abstract SVG placeholders per category",
+    "No photograph of subject provided - using abstract hero illustration",
+    "Project detail modal shows generic descriptions by category only",
+    "Contact form not implemented - only mailto: link (no backend)",
+    "Dark mode only via prefers-color-scheme, no manual toggle",
+    "Downloadable PDF not generated - browser print (Ctrl+P) used instead"
+  ]
+}

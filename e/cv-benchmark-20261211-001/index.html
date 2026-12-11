@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1e3a5f" media="(prefers-color-scheme: dark)">
+
+  <!-- SEO Básico -->
+  <title>Jaime Santana — Ingeniero y Desarrollador de Software</title>
+  <meta name="description" content="Ingeniero en sistemas computacionales e informáticos. Desarrollo full stack, sistemas geoespaciales, plataformas turísticas y experiencias gamificadas. Ambato, Ecuador.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Jaime Santana — Ingeniero y Desarrollador de Software">
+  <meta property="og:description" content="Desarrollo full stack, sistemas geoespaciales, plataformas turísticas y experiencias gamificadas.">
+  <meta property="og:url" content="https://jaime.santana.ec/">
+  <meta property="og:image" content="/assets/images/og-default.jpg">
+  <meta property="profile:first_name" content="Jaime">
+  <meta property="profile:last_name" content="Santana">
+  <meta property="profile:username" content="jaimesantana">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jaime Santana — Ingeniero y Desarrollador de Software">
+  <meta name="twitter:description" content="Desarrollo full stack, sistemas geoespaciales, plataformas turísticas y experiencias gamificadas.">
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaime Santana",
+    "jobTitle": "Ingeniero y Desarrollador de Software",
+    "url": "https://jaime.santana.ec/",
+    "email": "mailto:sistemas@santana.ec",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ambato",
+      "addressCountry": "EC"
+    },
+    "knowsAbout": [
+      "Desarrollo Full Stack",
+      "Sistemas Geoespaciales",
+      "Plataformas Turísticas",
+      "Experiencias Gamificadas",
+      "PHP/Laravel",
+      "JavaScript/Vue",
+      "PostgreSQL",
+      "WMS/WFS",
+      "Leaflet/CesiumJS"
+    ],
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Universidad Técnica de Ambato"
+    }
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Preconnect para fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- CSS Principal -->
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="/" class="nav-brand" aria-label="Jaime Santana - Inicio">
+        <span class="nav-brand-text">JS</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú">
+        <span class="nav-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu" role="list">
+        <li><a href="#perfil" class="nav-link">Perfil</a></li>
+        <li><a href="#trayectoria" class="nav-link">Trayectoria</a></li>
+        <li><a href="#competencias" class="nav-link">Competencias</a></li>
+        <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
+        <li><a href="#contacto" class="nav-link nav-link--cta">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-badge" aria-hidden="true">Ingeniero y Desarrollador de Software</p>
+          <h1 id="hero-title" class="hero-title">Jaime Santana</h1>
+          <p class="hero-subtitle">Ambato, Ecuador</p>
+          <div class="hero-description">
+            <p>Desarrollo soluciones web a medida, sistemas de información geográfica y plataformas turísticas con enfoque en calidad de software, optimización de procesos y aprendizaje continuo.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="#portafolio" class="btn btn--primary btn--lg">Ver Proyectos</a>
+            <a href="#contacto" class="btn btn--secondary btn--lg">Contactar</a>
+          </div>
+          <div class="hero-meta" aria-label="Información de contacto rápido">
+            <a href="mailto:sistemas@santana.ec" class="hero-meta-item">
+              <span class="hero-meta-icon" aria-hidden="true" data-lucide="mail"></span>
+              <span>sistemas@santana.ec</span>
+            </a>
+            <span class="hero-meta-item" aria-hidden="true">
+              <span class="hero-meta-icon" data-lucide="map-pin"></span>
+              <span>Ambato, Ecuador</span>
+            </span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-visual-card">
+            <div class="hero-visual-content">
+              <svg class="hero-illustration" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustración abstracta de desarrollo de software">
+                <defs>
+                  <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#1e40af;stop-opacity:0.1" />
+                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:0.1" />
+                  </linearGradient>
+                </defs>
+                <rect width="300" height="300" rx="24" fill="url(#grad1)"/>
+                <g stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6">
+                  <path d="M75 120 L150 80 L225 120" />
+                  <path d="M75 150 L150 110 L225 150" />
+                  <path d="M75 180 L150 140 L225 180" />
+                  <circle cx="150" cy="150" r="30" />
+                  <path d="M150 120 V180" />
+                  <path d="M120 150 H180" />
+                </g>
+                <g stroke="#1e40af" stroke-width="3" stroke-linecap="round">
+                  <path d="M100 200 Q150 170 200 200" />
+                  <path d="M100 220 Q150 190 200 220" />
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span data-lucide="chevron-down"></span>
+      </div>
+    </section>
+
+    <!-- Perfil Section -->
+    <section id="perfil" class="section section--perfil" aria-labelledby="perfil-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="perfil-title" class="section-title">Perfil Profesional</h2>
+          <p class="section-subtitle">Experiencia y especialidades</p>
+        </header>
+        <div class="perfil-grid">
+          <article class="perfil-card">
+            <h3 class="perfil-card-title">Desarrollo Full Stack</h3>
+            <p>Construcción de aplicaciones web completas: arquitectura backend, APIs REST, interfaces reactivas y bases de datos relacionales/no-relacionales. Experiencia en PHP/Laravel, JavaScript/Node.js, Vue.js y Python.</p>
+          </article>
+          <article class="perfil-card">
+            <h3 class="perfil-card-title">Sistemas Geoespaciales</h3>
+            <p>Implementación de portales cartográficos y servicios OGC (WMS/WFS). Trabajo con MapServer, Mapbender, Leaflet, CesiumJS y QGIS para visualización y análisis de datos territoriales.</p>
+          </article>
+          <article class="perfil-card">
+            <h3 class="perfil-card-title">Plataformas Turísticas</h3>
+            <p>Desarrollo de sistemas de información turística, inventarios de recursos y aplicaciones móviles híbridas para gobiernos provinciales y cámaras de turismo en Ecuador.</p>
+          </article>
+          <article class="perfil-card">
+            <h3 class="perfil-card-title">Experiencias Gamificadas</h3>
+            <p>Diseño e implementación de mecánicas de juego aplicadas a contextos educativos, turísticos y organizacionales para mejorar engagement y retención de usuarios.</p>
+          </article>
+        </div>
+        <div class="perfil-summary">
+          <p><strong>Formación:</strong> Ingeniería en Sistemas Computacionales e Informáticos (FISEI, Universidad Técnica de Ambato, 2009–2017). Bachillerato técnico en turismo (Colegio Técnico Provincia de Pastaza, 2002–2007). Estudios de ecoturismo (Universidad Ecológica Amazónica, Puyo).</p>
+          <p><strong>Enfoque actual:</strong> Optimización de procesos, calidad del software, arquitectura limpia y desarrollo de herramientas útiles que resuelvan problemas reales de organizaciones y comunidades.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trayectoria Section -->
+    <section id="trayectoria" class="section section--trayectoria" aria-labelledby="trayectoria-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="trayectoria-title" class="section-title">Trayectoria</h2>
+          <p class="section-subtitle">Experiencia laboral y educación</p>
+        </header>
+        <div class="timeline" role="list" aria-label="Cronología profesional">
+          <!-- Experiencia Laboral -->
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="2018-01-01/2019-12-31">2018 – 2019</time>
+              <h3 class="timeline-title">Ayudante de Investigación</h3>
+              <p class="timeline-organization">ESPE – CEDIA</p>
+              <ul class="timeline-details" role="list">
+                <li>Comunicación mediante WebSockets para teleoperación</li>
+                <li>Sistema de tratamiento y visualización de datos turísticos de la zona 3 de Ecuador</li>
+                <li>Coordinación de integrantes del equipo de desarrollo</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="2013-01-01/2017-12-31">2013 – 2017</time>
+              <h3 class="timeline-title">Desarrollador GeoPortal</h3>
+              <p class="timeline-organization">Honorable Gobierno Provincial de Tungurahua</p>
+              <ul class="timeline-details" role="list">
+                <li>Portal provincial de recursos naturales</li>
+                <li>Configuración de servicios cartográficos WMS/WFS</li>
+                <li>Sistema asociado al monitoreo hidrometeorológico</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="2009-01-01/2009-12-31">2009</time>
+              <h3 class="timeline-title">Técnico de Sistemas</h3>
+              <p class="timeline-organization">Cámara de Turismo de Pastaza</p>
+              <ul class="timeline-details" role="list">
+                <li>Soporte y mantenimiento del sitio web</li>
+                <li>Difusión de información turística</li>
+              </ul>
+            </div>
+          </article>
+          <!-- Educación -->
+          <article class="timeline-item timeline-item--education" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="2009-01-01/2017-12-31">2009 – 2017</time>
+              <h3 class="timeline-title">Ingeniería en Sistemas Computacionales e Informáticos</h3>
+              <p class="timeline-organization">FISEI, Universidad Técnica de Ambato</p>
+            </div>
+          </article>
+          <article class="timeline-item timeline-item--education" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="2002-01-01/2007-12-31">2002 – 2007</time>
+              <h3 class="timeline-title">Bachillerato Técnico en Turismo (Especialización Comercial Turística)</h3>
+              <p class="timeline-organization">Colegio Técnico Provincia de Pastaza</p>
+            </div>
+          </article>
+          <article class="timeline-item timeline-item--education" role="listitem">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <time class="timeline-date" datetime="">Sin fechas verificadas</time>
+              <h3 class="timeline-title">Estudios de Ecoturismo (2 años, previos a ingeniería)</h3>
+              <p class="timeline-organization">Universidad Ecológica Amazónica, Puyo</p>
+              <p class="timeline-note">No se interpretó como título concluido según base de datos común.</p>
+            </div>
+          </article>
+        </div>
+        <p class="timeline-note-global">El relato general menciona colaboración en plataformas turísticas de Tungurahua, Pastaza y Morona Santiago, y sistemas a medida para distintas organizaciones. No se documentan cargos posteriores a 2019 en la base común.</p>
+      </div>
+    </section>
+
+    <!-- Competencias Section -->
+    <section id="competencias" class="section section--competencias" aria-labelledby="competencias-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="competencias-title" class="section-title">Competencias</h2>
+          <p class="section-subtitle">Agrupadas por capacidades documentadas</p>
+        </header>
+        <div class="skills-grid">
+          <article class="skills-category">
+            <header class="skills-category-header">
+              <span class="skills-category-icon" data-lucide="code" aria-hidden="true"></span>
+              <h3 class="skills-category-title">Desarrollo Web</h3>
+            </header>
+            <ul class="skills-list" role="list">
+              <li>PHP / Laravel</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Vue.js</li>
+              <li>Node.js</li>
+              <li>Python</li>
+              <li>HTML5 / CSS3</li>
+              <li>jQuery</li>
+              <li>D3.js</li>
+              <li>WordPress / CMS</li>
+            </ul>
+          </article>
+          <article class="skills-category">
+            <header class="skills-category-header">
+              <span class="skills-category-icon" data-lucide="database" aria-hidden="true"></span>
+              <h3 class="skills-category-title">Datos</h3>
+            </header>
+            <ul class="skills-list" role="list">
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>SQL Server</li>
+              <li>MongoDB</li>
+            </ul>
+          </article>
+          <article class="skills-category">
+            <header class="skills-category-header">
+              <span class="skills-category-icon" data-lucide="globe" aria-hidden="true"></span>
+              <h3 class="skills-category-title">Geoespacial</h3>
+            </header>
+            <ul class="skills-list" role="list">
+              <li>WMS / WFS (OGC)</li>
+              <li>MapServer</li>
+              <li>QGIS</li>
+              <li>Mapbender</li>
+              <li>Leaflet</li>
+              <li>CesiumJS</li>
+              <li>Google Maps API</li>
+            </ul>
+          </article>
+          <article class="skills-category">
+            <header class="skills-category-header">
+              <span class="skills-category-icon" data-lucide="cpu" aria-hidden="true"></span>
+              <h3 class="skills-category-title">Otras Tecnologías</h3>
+            </header>
+            <ul class="skills-list" role="list">
+              <li>Java</li>
+              <li>.NET / C#</li>
+              <li>Dart</li>
+              <li>Git</li>
+            </ul>
+          </article>
+        </div>
+        <p class="skills-disclaimer">Esta lista refleja tecnologías que aparecen en el CV original. No acredita niveles de dominio, certificaciones ni experiencia actual con versiones específicas. No se utilizan barras de porcentaje ni escalas arbitrarias.</p>
+      </div>
+    </section>
+
+    <!-- Portafolio Section -->
+    <section id="portafolio" class="section section--portafolio" aria-labelledby="portafolio-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="portafolio-title" class="section-title">Portafolio</h2>
+          <p class="section-subtitle">Proyectos significativos documentados</p>
+        </header>
+        <div class="portfolio-controls" role="search" aria-label="Filtrar proyectos">
+          <div class="portfolio-search">
+            <label for="portfolio-search" class="visually-hidden">Buscar proyectos</label>
+            <span class="search-icon" data-lucide="search" aria-hidden="true"></span>
+            <input type="search" id="portfolio-search" placeholder="Buscar por nombre..." aria-describedby="portfolio-search-hint">
+            <span id="portfolio-search-hint" class="visually-hidden">Escribe para filtrar la lista de proyectos</span>
+          </div>
+          <div class="portfolio-filters" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter-btn filter-btn--active" data-filter="all" aria-pressed="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="turismo" aria-pressed="false">Turismo</button>
+            <button type="button" class="filter-btn" data-filter="geoespacial" aria-pressed="false">Geoespacial</button>
+            <button type="button" class="filter-btn" data-filter="gamificacion" aria-pressed="false">Gamificación</button>
+            <button type="button" class="filter-btn" data-filter="sistemas" aria-pressed="false">Sistemas</button>
+            <button type="button" class="filter-btn" data-filter="otros" aria-pressed="false">Otros</button>
+          </div>
+        </div>
+        <div id="portfolio-grid" class="portfolio-grid" role="list" aria-label="Lista de proyectos">
+          <!-- Proyectos se inyectan vía JS -->
+        </div>
+        <p id="portfolio-empty" class="portfolio-empty visually-hidden" aria-live="polite">No se encontraron proyectos con los filtros actuales.</p>
+        <div class="portfolio-legend">
+          <p><strong>Nota:</strong> Los proyectos listados provienen del catálogo documentado en la base común. No se asignan año individual, tecnología, cargo, resultado o cliente sin evidencia adicional. Los proyectos se agrupan por temática evidente basándose en sus nombres.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="section section--contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="contacto-title" class="section-title">Contacto</h2>
+          <p class="section-subtitle">Canal profesional válido</p>
+        </header>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true" data-lucide="mail"></div>
+            <h3 class="contact-title">Email Profesional</h3>
+            <a href="mailto:sistemas@santana.ec" class="contact-link">sistemas@santana.ec</a>
+            <p class="contact-desc">Canal principal para consultas profesionales, colaboraciones y oportunidades.</p>
+          </article>
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true" data-lucide="map-pin"></div>
+            <h3 class="contact-title">Ubicación</h3>
+            <p class="contact-link">Ambato, Ecuador</p>
+            <p class="contact-desc">Disponible para trabajo remoto y presencial en la región andina.</p>
+          </article>
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true" data-lucide="globe"></div>
+            <h3 class="contact-title">Sitio de Referencia</h3>
+            <a href="https://jaime.santana.ec/" target="_blank" rel="noopener noreferrer" class="contact-link">jaime.santana.ec</a>
+            <p class="contact-desc">Versión anterior del CV y portafolio (no navega a esta versión).</p>
+          </article>
+        </div>
+        <div class="contact-note">
+          <p>No se incluye número de teléfono ni dirección exacta por privacidad. No se simula envío de formulario sin infraestructura backend real.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-main">
+        <p class="footer-name">Jaime Santana</p>
+        <p class="footer-tagline">Ingeniero y Desarrollador de Software · Ambato, Ecuador</p>
+      </div>
+      <nav class="footer-nav" aria-label="Enlaces secundarios">
+        <a href="#hero" class="footer-link">Inicio</a>
+        <a href="#perfil" class="footer-link">Perfil</a>
+        <a href="#trayectoria" class="footer-link">Trayectoria</a>
+        <a href="#competencias" class="footer-link">Competencias</a>
+        <a href="#portafolio" class="footer-link">Portafolio</a>
+        <a href="#contacto" class="footer-link">Contacto</a>
+      </nav>
+      <div class="footer-meta">
+        <p class="footer-copyright">© 2026 Jaime Santana. CV Benchmark - Versión experimental.</p>
+        <p class="footer-base">Construido con HTML semántico, CSS moderno y JavaScript vanilla.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal para detalle de proyecto -->
+  <dialog id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" tabindex="-1" aria-hidden="true"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar detalle del proyecto" data-lucide="x"></button>
+      <div class="modal-body">
+        <header class="modal-header">
+          <h3 id="modal-title" class="modal-title"></h3>
+          <span id="modal-category" class="modal-category"></span>
+        </header>
+        <div id="modal-content" class="modal-description"></div>
+        <footer class="modal-footer">
+          <div id="modal-tags" class="modal-tags" aria-label="Tecnologías y etiquetas"></div>
+        </footer>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Scripts -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

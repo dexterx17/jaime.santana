@@ -1,0 +1,19 @@
+/* ==========================================================================
+   Main Styles - Import Order Matters
+   ========================================================================== */
+@import './variables.css';
+@import './reset.css';
+@import './utilities.css';
+@import './components/buttons.css';
+@import './components/cards.css';
+@import './components/navigation.css';
+@import './components/forms.css';
+@import './components/modal.css';
+@import './sections/hero.css';
+@import './sections/profile.css';
+@import './sections/timeline.css';
+@import './sections/skills.css';
+@import './sections/portfolio.css';
+@import './sections/contact.css';
+@import './sections/footer.css';
+@import './print.css';

@@ -1,0 +1,63 @@
+/* ==========================================================================
+   Profile Section
+   ========================================================================== */
+
+.section--perfil {
+  background-color: var(--bg-secondary);
+}
+
+.perfil-grid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+@media (min-width: 640px) {
+  .perfil-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .perfil-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.perfil-card {
+  padding: var(--space-6);
+  height: 100%;
+}
+
+.perfil-card__title {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-3);
+}
+
+.perfil-card p {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.perfil-summary {
+  margin-top: var(--space-10);
+  padding: var(--space-8);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+}
+
+.perfil-summary p {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--text-secondary);
+}
+
+.perfil-summary strong {
+  color: var(--text-primary);
+}
+
+.perfil-summary p + p {
+  margin-top: var(--space-4);
+}

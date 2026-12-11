@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Portfolio Section
+   ========================================================================== */
+
+.portfolio-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .portfolio-controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.portfolio-search {
+  flex: 1;
+  max-width: 320px;
+}
+
+.search-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.search-icon {
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--text-tertiary);
+  pointer-events: none;
+}
+
+.portfolio-search .form-input {
+  padding-left: var(--space-10);
+}
+
+.portfolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+@media (min-width: 768px) {
+  .portfolio-filters {
+    flex-wrap: nowrap;
+  }
+}
+
+.portfolio-grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.portfolio-card {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity var(--transition-base), transform var(--transition-base), visibility var(--transition-base);
+}
+
+.portfolio-card.is-hidden {
+  opacity: 0;
+  transform: scale(0.95);
+  pointer-events: none;
+  position: absolute;
+  visibility: hidden;
+}
+
+.portfolio-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-12);
+  color: var(--text-tertiary);
+}
+
+.portfolio-legend {
+  margin-top: var(--space-8);
+  padding: var(--space-4) var(--space-6);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+  line-height: var(--leading-relaxed);
+}
+
+.portfolio-legend strong {
+  color: var(--text-secondary);
+}
+
+/* Category badge colors */
+.portfolio-card__category[data-category="turismo"] {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.portfolio-card__category[data-category="geoespacial"] {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.portfolio-card__category[data-category="gamificacion"] {
+  background-color: #fce7f3;
+  color: #9d174d;
+}
+
+.portfolio-card__category[data-category="sistemas"] {
+  background-color: #e0e7ff;
+  color: #312e81;
+}
+
+.portfolio-card__category[data-category="otros"] {
+  background-color: var(--accent-primary-light);
+  color: var(--accent-primary);
+}
+
+@media (prefers-color-scheme: dark) {
+  .portfolio-card__category[data-category="turismo"] {
+    background-color: #78350f;
+    color: #fde68a;
+  }
+
+  .portfolio-card__category[data-category="geoespacial"] {
+    background-color: #1e3a5f;
+    color: #93c5fd;
+  }
+
+  .portfolio-card__category[data-category="gamificacion"] {
+    background-color: #831843;
+    color: #fbcfe8;
+  }
+
+  .portfolio-card__category[data-category="sistemas"] {
+    background-color: #312e81;
+    color: #c7d2fe;
+  }
+
+  .portfolio-card__category[data-category="otros"] {
+    background-color: var(--accent-primary-lighter);
+    color: var(--text-link);
+  }
+}

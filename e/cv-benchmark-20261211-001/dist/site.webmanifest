@@ -1,0 +1,21 @@
+{
+  "name": "Jaime Santana - CV y Portafolio",
+  "short_name": "Jaime Santana",
+  "description": "Ingeniero y Desarrollador de Software - Desarrollo full stack, sistemas geoespaciales, plataformas turísticas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "portfolio", "developer"],
+  "lang": "es",
+  "dir": "ltr"
+}
