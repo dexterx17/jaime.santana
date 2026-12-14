@@ -1,0 +1,40 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import Track from './Track.astro';
+import { education, experience, milestones } from '../data/cv';
+
+const intro =
+  'El recorrido en cuatro etapas. Debajo, el detalle de cada periodo con sus responsabilidades documentadas.';
+---
+
+<section id="trayectoria" class="section section--tint" aria-labelledby="trayectoria-titulo">
+  <div class="wrap">
+    <SectionHeading index="02" title="Trayectoria" id="trayectoria-titulo" intro={intro} />
+
+    <ol class="milestones reveal" aria-label="Etapas del recorrido">
+      {
+        milestones.map((milestone) => (
+          <li class="milestone">
+            <span class="milestone-year">{milestone.year}</span>
+            <span class="milestone-label">{milestone.label}</span>
+          </li>
+        ))
+      }
+    </ol>
+
+    <div class="track-grid">
+      <Track
+        title={experience.title}
+        icon="briefcase"
+        entries={experience.entries}
+        note={experience.note}
+      />
+      <Track
+        title={education.title}
+        icon="graduation"
+        entries={education.entries}
+        style="--track-delay:120ms"
+      />
+    </div>
+  </div>
+</section>

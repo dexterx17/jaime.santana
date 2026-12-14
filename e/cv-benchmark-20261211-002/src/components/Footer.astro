@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+import { contact, identity } from '../data/cv';
+---
+
+<footer class="site-footer no-print">
+  <div class="wrap footer-inner">
+    <p>{identity.name} · {identity.role} · {identity.location}</p>
+    <div class="footer-links">
+      <a href={`mailto:${identity.email}`}>
+        <Icon name="mail" size={16} />
+        {identity.email}
+      </a>
+      <button type="button" data-print data-js-only hidden>
+        <Icon name="print" size={16} />
+        {contact.printLabel}
+      </button>
+    </div>
+  </div>
+</footer>

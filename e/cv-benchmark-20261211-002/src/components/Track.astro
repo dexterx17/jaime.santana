@@ -1,0 +1,39 @@
+---
+import type { Entry } from '../data/cv';
+import Icon from './Icon.astro';
+
+interface Props {
+  title: string;
+  icon: string;
+  entries: Entry[];
+  note?: string;
+  /** Retraso (CSS) de la animación de aparición. */
+  style?: string;
+}
+
+const { title, icon, entries, note, style = '--track-delay:0ms' } = Astro.props;
+---
+
+<div class="track reveal" style={style}>
+  <h3 class="track-title"><Icon name={icon} />{title}</h3>
+  {note && <p class="note track-note">{note}</p>}
+  <ol>
+    {
+      entries.map((entry) => (
+        <li class="entry">
+          <span class="entry-period">{entry.period}</span>
+          <h4 class="entry-role">{entry.title}</h4>
+          <p class="entry-org">{entry.org}</p>
+          {entry.activities && (
+            <ul class="entry-activities">
+              {entry.activities.map((activity) => (
+                <li>{activity}</li>
+              ))}
+            </ul>
+          )}
+          {entry.note && <p class="entry-note">{entry.note}</p>}
+        </li>
+      ))
+    }
+  </ol>
+</div>

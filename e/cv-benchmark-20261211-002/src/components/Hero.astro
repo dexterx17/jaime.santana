@@ -1,0 +1,73 @@
+---
+import { Image } from 'astro:assets';
+import ContourMap from './ContourMap.astro';
+import Icon from './Icon.astro';
+import { identity } from '../data/cv';
+import portrait from '../assets/img/jaime.jpg';
+---
+
+<section class="hero no-print" id="inicio" aria-labelledby="titulo-principal">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <Image
+          class="hero-avatar"
+          src={portrait}
+          alt=""
+          width={56}
+          widths={[112, 168]}
+          sizes="56px"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <span class="eyebrow-text">
+          <span class="eyebrow-role">{identity.role}</span>
+          <span class="eyebrow-loc"><Icon name="pin" size={14} />{identity.location}</span>
+        </span>
+      </p>
+
+      <h1 id="titulo-principal">{identity.name}</h1>
+      <p class="hero-tagline">{identity.tagline}</p>
+      <p class="hero-lede">{identity.lede}</p>
+
+      <div class="hero-actions">
+        <a class="button button--primary" href="#proyectos">
+          Ver proyectos
+          <Icon name="arrow-down" size={18} />
+        </a>
+        <a class="button button--secondary" href="#contacto">Contactar</a>
+      </div>
+    </div>
+
+    <!--
+      Motivo cartográfico con el retrato sobre el pico principal (60 %, 36 %).
+      En móvil solo se aprecia el fondo de la esquina; en escritorio es un panel.
+    -->
+    <div class="hero-map" aria-hidden="true">
+      <ContourMap class="contours--animate" />
+      <figure class="hero-portrait">
+        <Image
+          src={portrait}
+          alt=""
+          width={240}
+          widths={[160, 240, 320, 480]}
+          sizes="(min-width: 980px) 16vw, 56px"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+      <div class="hero-north">
+        <span>N</span>
+        <svg width="14" height="24" viewBox="0 0 14 24" fill="currentColor" aria-hidden="true">
+          <path d="M7 1l4.6 9.2L7 8.6l-4.6 1.6L7 1z"></path>
+          <path d="M6.4 10h1.2v13H6.4z"></path>
+        </svg>
+      </div>
+      <div class="hero-legend">
+        <span class="hero-legend-k">Punto de origen</span>
+        <strong>{identity.location}</strong>
+        <span>{identity.coordinates}</span>
+      </div>
+    </div>
+  </div>
+</section>

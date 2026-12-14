@@ -1,0 +1,120 @@
+$ BASE_PATH=/e/prueba-ruta OUT_DIR=/tmp/opencode/cv-basepath-dist npm run build
+
+> cv-jaime-santana@1.0.0 build
+> astro build
+
+00:47:58 [types] Generated 208ms
+00:47:58 [build] output: "static"
+00:47:58 [build] mode: "static"
+00:47:58 [build] directory: /tmp/opencode/cv-basepath-dist/
+00:47:58 [build] Collecting build info...
+00:47:58 [build] ✓ Completed in 237ms.
+00:47:58 [build] Building static entrypoints...
+00:47:58 [vite] ✓ built in 289ms
+00:47:58 [vite] ✓ built in 18ms
+00:47:58 [build] Rearranging server assets...
+
+ generating static routes 
+00:47:58   ├─ /index.html (+72ms) 
+00:47:58 ✓ Completed in 85ms.
+
+ generating optimized images 
+00:47:58 [vite] ✓ built in 13ms
+00:47:58   ▶ /_astro/jaime.B-3mPylx_Z1NEikM.webp (before: 43kB, after: 4kB) (+246ms) (1/93)
+00:47:58   ▶ /_astro/sistema-web-turistico-morona-santiago.CxywbNyA_1jC4WC.webp (before: 166kB, after: 8kB) (+246ms) (2/93)
+00:47:58   ▶ /_astro/proyecto-dide-tungurahua.B9KoNAIq_Z1WDhuR.webp (before: 172kB, after: 13kB) (+246ms) (3/93)
+00:47:58   ▶ /_astro/sistema-gestion-bomberos.DPlPnaNw_26eFg4.webp (before: 67kB, after: 7kB) (+246ms) (4/93)
+00:47:58   ▶ /_astro/app-morona-santiago.DUuRkC5p_S1Rzz.webp (before: 332kB, after: 23kB) (+246ms) (5/93)
+00:47:58   ▶ /_astro/red-hidrometeorologica-tungurahua.I-RVUTO0_Zyp6IW.webp (before: 237kB, after: 13kB) (+246ms) (6/93)
+00:47:58   ▶ /_astro/fireman-v2.TKJ0dCLH_ZjMclU.webp (before: 354kB, after: 10kB) (+246ms) (7/93)
+00:47:58   ▶ /_astro/haku-fit.Dwf7w0Ka_2vbsV9.webp (before: 719kB, after: 14kB) (+246ms) (8/93)
+00:47:58   ▶ /_astro/nova-network.DVyWBNEO_1vSdcB.webp (before: 571kB, after: 20kB) (+246ms) (9/93)
+00:47:58   ▶ /_astro/ranktt.Cx2e_Lv5_23Aj3j.webp (before: 755kB, after: 18kB) (+329ms) (10/93)
+00:47:58   ▶ /_astro/jaime.B-3mPylx_Z1jLCNe.webp (before: 43kB, after: 13kB) (+83ms) (11/93)
+00:47:58   ▶ /_astro/exbi.3RCKRmlP_Z1sQeH9.webp (before: 1382kB, after: 18kB) (+329ms) (12/93)
+00:47:58   ▶ /_astro/fireman-v1.C0plW74P_1D5XCD.webp (before: 1024kB, after: 16kB) (+329ms) (13/93)
+00:47:58   ▶ /_astro/sistema-web-turistico-morona-santiago.CxywbNyA_Z2doB2o.webp (before: 166kB, after: 16kB) (+84ms) (14/93)
+00:47:58   ▶ /_astro/proyecto-dide-tungurahua.B9KoNAIq_1YWsup.webp (before: 172kB, after: 23kB) (+84ms) (15/93)
+00:47:58   ▶ /_astro/sistema-gestion-bomberos.DPlPnaNw_Z2cO6W5.webp (before: 67kB, after: 13kB) (+83ms) (16/93)
+00:47:58   ▶ /_astro/red-hidrometeorologica-tungurahua.I-RVUTO0_Z28Ijg4.webp (before: 237kB, after: 26kB) (+83ms) (17/93)
+00:47:58   ▶ /_astro/app-morona-santiago.DUuRkC5p_ZGfpu6.webp (before: 332kB, after: 40kB) (+84ms) (18/93)
+00:47:59   ▶ /_astro/fireman-v2.TKJ0dCLH_2qwv6a.webp (before: 354kB, after: 18kB) (+215ms) (19/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_2fHwYU.webp (before: 43kB, after: 2kB) (+132ms) (20/93)
+00:47:59   ▶ /_astro/haku-fit.Dwf7w0Ka_1zLVvC.webp (before: 719kB, after: 25kB) (+215ms) (21/93)
+00:47:59   ▶ /_astro/nova-network.DVyWBNEO_bRoGK.webp (before: 571kB, after: 39kB) (+215ms) (22/93)
+00:47:59   ▶ /_astro/ranktt.Cx2e_Lv5_Z1kLJ99.webp (before: 755kB, after: 34kB) (+132ms) (23/93)
+00:47:59   ▶ /_astro/exbi.3RCKRmlP_13752g.webp (before: 1382kB, after: 35kB) (+132ms) (24/93)
+00:47:59   ▶ /_astro/fireman-v1.C0plW74P_d6hSw.webp (before: 1024kB, after: 29kB) (+132ms) (25/93)
+00:47:59   ▶ /_astro/sistema-web-turistico-morona-santiago.CxywbNyA_Z1GcIi4.webp (before: 166kB, after: 30kB) (+132ms) (26/93)
+00:47:59   ▶ /_astro/proyecto-dide-tungurahua.B9KoNAIq_Zl7OBB.webp (before: 172kB, after: 41kB) (+132ms) (27/93)
+00:47:59   ▶ /_astro/sistema-gestion-bomberos.DPlPnaNw_1bDfk2.webp (before: 67kB, after: 23kB) (+306ms) (28/93)
+00:47:59   ▶ /_astro/app-morona-santiago.DUuRkC5p_2qE1D0.webp (before: 332kB, after: 40kB) (+306ms) (29/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_28Cg5P.webp (before: 43kB, after: 4kB) (+174ms) (30/93)
+00:47:59   ▶ /_astro/red-hidrometeorologica-tungurahua.I-RVUTO0_1imX82.webp (before: 237kB, after: 51kB) (+306ms) (31/93)
+00:47:59   ▶ /_astro/fireman-v2.TKJ0dCLH_ZbyvNb.webp (before: 354kB, after: 34kB) (+175ms) (32/93)
+00:47:59   ▶ /_astro/ranktt.Cx2e_Lv5_Z1TIub5.webp (before: 755kB, after: 64kB) (+174ms) (33/93)
+00:47:59   ▶ /_astro/nova-network.DVyWBNEO_1gtmvJ.webp (before: 571kB, after: 69kB) (+175ms) (34/93)
+00:47:59   ▶ /_astro/haku-fit.Dwf7w0Ka_Z1knOym.webp (before: 719kB, after: 42kB) (+175ms) (35/93)
+00:47:59   ▶ /_astro/exbi.3RCKRmlP_FTOTc.webp (before: 1382kB, after: 63kB) (+174ms) (36/93)
+00:47:59   ▶ /_astro/fireman-v1.C0plW74P_Z26uMSv.webp (before: 1024kB, after: 52kB) (+358ms) (37/93)
+00:47:59   ▶ /_astro/sistema-web-turistico-morona-santiago.CxywbNyA_Z2rsfvN.webp (before: 166kB, after: 39kB) (+359ms) (38/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_ZsV9cC.webp (before: 43kB, after: 3kB) (+185ms) (39/93)
+00:47:59   ▶ /_astro/app-morona-santiago.DUuRkC5p_1DQI83.webp (before: 332kB, after: 40kB) (+185ms) (40/93)
+00:47:59   ▶ /_astro/proyecto-dide-tungurahua.B9KoNAIq_1MxowH.webp (before: 172kB, after: 51kB) (+359ms) (41/93)
+00:47:59   ▶ /_astro/sistema-gestion-bomberos.DPlPnaNw_6oBjH.webp (before: 67kB, after: 28kB) (+185ms) (42/93)
+00:47:59   ▶ /_astro/red-hidrometeorologica-tungurahua.I-RVUTO0_ZwDISw.webp (before: 237kB, after: 66kB) (+185ms) (43/93)
+00:47:59   ▶ /_astro/fireman-v2.TKJ0dCLH_1VlILE.webp (before: 354kB, after: 43kB) (+185ms) (44/93)
+00:47:59   ▶ /_astro/ranktt.Cx2e_Lv5_1onyaH.webp (before: 755kB, after: 81kB) (+185ms) (45/93)
+00:47:59   ▶ /_astro/nova-network.DVyWBNEO_p7G3D.webp (before: 571kB, after: 87kB) (+293ms) (46/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_Z26ejhe.webp (before: 43kB, after: 7kB) (+109ms) (47/93)
+00:47:59   ▶ /_astro/pacat.Bj09xE7g_ZkPz7x.webp (before: 155kB, after: 7kB) (+109ms) (48/93)
+00:47:59   ▶ /_astro/haku-fit.Dwf7w0Ka_Kcwfm.webp (before: 719kB, after: 52kB) (+294ms) (49/93)
+00:47:59   ▶ /_astro/rusaccents.D7Lpa2rB_Z1Ch64w.webp (before: 38kB, after: 3kB) (+109ms) (50/93)
+00:47:59   ▶ /_astro/petgis.CD1-w5j5_65Jxd.webp (before: 133kB, after: 8kB) (+109ms) (51/93)
+00:47:59   ▶ /_astro/somec.FbDn6plE_Z1Rf1XE.webp (before: 291kB, after: 25kB) (+109ms) (52/93)
+00:47:59   ▶ /_astro/fireman-v1.C0plW74P_Z1NY8ed.webp (before: 1024kB, after: 64kB) (+110ms) (53/93)
+00:47:59   ▶ /_astro/pillaro-ciudad-leyenda.wYcdUFre_Z1sdUbB.webp (before: 117kB, after: 14kB) (+109ms) (54/93)
+00:47:59   ▶ /_astro/exbi.3RCKRmlP_SUm13.webp (before: 1382kB, after: 80kB) (+346ms) (55/93)
+00:47:59   ▶ /_astro/rionet.B-oqJ9H1_Z2sbgQn.webp (before: 151kB, after: 9kB) (+183ms) (56/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_1lEEs6.webp (before: 43kB, after: 11kB) (+75ms) (57/93)
+00:47:59   ▶ /_astro/el-informativo.D1xCVohk_1noHUp.webp (before: 740kB, after: 4kB) (+183ms) (58/93)
+00:47:59   ▶ /_astro/pacat.Bj09xE7g_1LUYWp.webp (before: 155kB, after: 15kB) (+75ms) (59/93)
+00:47:59   ▶ /_astro/rusaccents.D7Lpa2rB_1ytcon.webp (before: 38kB, after: 6kB) (+75ms) (60/93)
+00:47:59   ▶ /_astro/petgis.CD1-w5j5_Z10yLLB.webp (before: 133kB, after: 16kB) (+75ms) (61/93)
+00:47:59   ▶ /_astro/epmc.BSdsC20V_Z29YVg8.webp (before: 823kB, after: 9kB) (+124ms) (62/93)
+00:47:59   ▶ /_astro/beavr.ynIfLD7n_14Dq67.webp (before: 29kB, after: 6kB) (+123ms) (63/93)
+00:47:59   ▶ /_astro/somec.FbDn6plE_Z1exKFN.webp (before: 291kB, after: 49kB) (+169ms) (64/93)
+00:47:59   ▶ /_astro/pillaro-ciudad-leyenda.wYcdUFre_1YePV3.webp (before: 117kB, after: 25kB) (+169ms) (65/93)
+00:47:59   ▶ /_astro/wekain.DLuZki_D_Z1W5NEE.webp (before: 102kB, after: 26kB) (+169ms) (66/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_ZxjWke.webp (before: 43kB, after: 20kB) (+95ms) (67/93)
+00:47:59   ▶ /_astro/rionet.B-oqJ9H1_1vlkCJ.webp (before: 151kB, after: 17kB) (+95ms) (68/93)
+00:47:59   ▶ /_astro/el-informativo.D1xCVohk_Z2eDsh8.webp (before: 740kB, after: 9kB) (+95ms) (69/93)
+00:47:59   ▶ /_astro/pacat.Bj09xE7g_lvFqN.webp (before: 155kB, after: 29kB) (+170ms) (70/93)
+00:47:59   ▶ /_astro/rusaccents.D7Lpa2rB_1MwM0J.webp (before: 38kB, after: 13kB) (+170ms) (71/93)
+00:47:59   ▶ /_astro/beavr.ynIfLD7n_bjcqL.webp (before: 29kB, after: 12kB) (+154ms) (72/93)
+00:47:59   ▶ /_astro/epmc.BSdsC20V_Z2dal85.webp (before: 823kB, after: 16kB) (+154ms) (73/93)
+00:47:59   ▶ /_astro/petgis.CD1-w5j5_1YX1F3.webp (before: 133kB, after: 30kB) (+203ms) (74/93)
+00:47:59   ▶ /_astro/jaime.B-3mPylx_29gVNb.webp (before: 43kB, after: 0kB) (+108ms) (75/93)
+00:47:59   ▶ /_astro/wekain.DLuZki_D_Z1gX2Bt.webp (before: 102kB, after: 52kB) (+109ms) (76/93)
+00:47:59   ▶ /_astro/pillaro-ciudad-leyenda.wYcdUFre_Jgd7g.webp (before: 117kB, after: 45kB) (+109ms) (77/93)
+00:47:59   ▶ /_astro/rionet.B-oqJ9H1_Z18Gvxe.webp (before: 151kB, after: 31kB) (+191ms) (78/93)
+00:47:59   ▶ /_astro/somec.FbDn6plE_Z1nqMXJ.webp (before: 291kB, after: 90kB) (+192ms) (79/93)
+00:47:59   ▶ /_astro/el-informativo.D1xCVohk_Z1cvL30.webp (before: 740kB, after: 16kB) (+223ms) (80/93)
+00:47:59   ▶ /_astro/beavr.ynIfLD7n_s6ncy.webp (before: 29kB, after: 13kB) (+115ms) (81/93)
+00:47:59   ▶ /_astro/pacat.Bj09xE7g_Zz2Get.webp (before: 155kB, after: 39kB) (+148ms) (82/93)
+00:47:59   ▶ /_astro/rusaccents.D7Lpa2rB_SW99d.webp (before: 38kB, after: 17kB) (+148ms) (83/93)
+00:47:59   ▶ /_astro/epmc.BSdsC20V_ZMKdqH.webp (before: 823kB, after: 27kB) (+115ms) (84/93)
+00:48:00   ▶ /_astro/petgis.CD1-w5j5_1k0Mp7.webp (before: 133kB, after: 37kB) (+192ms) (85/93)
+00:48:00   ▶ /_astro/wekain.DLuZki_D_JA6e4.webp (before: 102kB, after: 82kB) (+192ms) (86/93)
+00:48:00   ▶ /_astro/rionet.B-oqJ9H1_Z1ovxjn.webp (before: 151kB, after: 39kB) (+123ms) (87/93)
+00:48:00   ▶ /_astro/pillaro-ciudad-leyenda.wYcdUFre_1WX0EB.webp (before: 117kB, after: 57kB) (+206ms) (88/93)
+00:48:00   ▶ /_astro/beavr.ynIfLD7n_Z2cYyIQ.webp (before: 29kB, after: 13kB) (+91ms) (89/93)
+00:48:00   ▶ /_astro/el-informativo.D1xCVohk_2moWDM.webp (before: 740kB, after: 21kB) (+92ms) (90/93)
+00:48:00   ▶ /_astro/somec.FbDn6plE_Z1yr9uE.webp (before: 291kB, after: 114kB) (+144ms) (91/93)
+00:48:00   ▶ /_astro/wekain.DLuZki_D_Z1bo6Ja.webp (before: 102kB, after: 82kB) (+69ms) (92/93)
+00:48:00   ▶ /_astro/epmc.BSdsC20V_1DN8oC.webp (before: 823kB, after: 36kB) (+147ms) (93/93)
+00:48:00 ✓ Completed in 1.47s.
+
+00:48:00 [build] ✓ Completed in 1.90s.
+00:48:00 [build] 1 page(s) built in 2.14s
+00:48:00 [build] Complete!

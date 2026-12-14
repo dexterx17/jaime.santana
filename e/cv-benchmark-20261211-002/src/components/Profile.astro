@@ -1,0 +1,30 @@
+---
+import Icon from './Icon.astro';
+import SectionHeading from './SectionHeading.astro';
+import { profile } from '../data/cv';
+---
+
+<section id="perfil" class="section" aria-labelledby="perfil-titulo">
+  <div class="wrap">
+    <SectionHeading index="01" title="Perfil" id="perfil-titulo" />
+    <div class="profile-grid">
+      <div class="profile-text reveal">
+        {profile.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+
+      <aside class="specialties reveal" style="--reveal-delay:120ms" aria-labelledby="especialidades-titulo">
+        <h3 id="especialidades-titulo">{profile.specialties.title}</h3>
+        <ul>
+          {
+            profile.specialties.items.map((item) => (
+              <li>
+                <Icon name={item.icon} />
+                <span>{item.text}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>

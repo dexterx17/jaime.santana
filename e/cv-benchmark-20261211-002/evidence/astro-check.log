@@ -1,0 +1,17 @@
+$ npm run check
+
+> cv-jaime-santana@1.0.0 check
+> astro check
+
+00:48:04 [types] Generated 53ms
+00:48:04 [check] Getting diagnostics for Astro files in /var/www/html/jaime.santana/e/cv-benchmark-20261211-002...
+src/pages/index.astro:278:31 - warning ts(6387): The signature '(commandId: string, showUI?: boolean | undefined, value?: string | undefined): boolean' of 'document.execCommand' is deprecated.
+
+278             copied = document.execCommand('copy');
+                                  ~~~~~~~~~~~
+
+Result (20 files): 
+- 0 errors
+- 0 warnings
+- 1 hint
+

@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "run_id": "cv-benchmark-20261211-002",
+  "provider": "opencode-go",
+  "model": "glm-5.4",
+  "agent_tool": "opencode",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": [
+    "Astro 7.5.0",
+    "TypeScript 5.9.3",
+    "sharp 0.35.6",
+    "Fraunces Variable 5.3.1 (Fontsource)",
+    "IBM Plex Sans 5.3.1 (Fontsource)",
+    "IBM Plex Mono 5.3.2 (Fontsource)",
+    "Playwright 1.66.0",
+    "axe-core 4.14.1"
+  ],
+  "install_command": "npm ci",
+  "dev_command": "npm run dev",
+  "build_command": "npm run build",
+  "test_command": "npm test",
+  "artifact_path": "dist/",
+  "port": 4321,
+  "base_path_supported": true,
+  "started_at": "2026-12-11T16:11:58Z",
+  "ended_at": "2026-12-14T00:57:30.446Z",
+  "elapsed_seconds": 204332,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 2,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "build",
+      "command": "npm run build",
+      "status": "pass",
+      "evidence": "evidence/build.log",
+      "detail": "Compilación estática sin errores; se generó dist/index.html"
+    },
+    {
+      "name": "astro-check",
+      "command": "npm run check",
+      "status": "pass",
+      "evidence": "evidence/astro-check.log",
+      "detail": "Diagnósticos de tipos de Astro sin errores"
+    },
+    {
+      "name": "contenido-fiel-a-la-base",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "43 datos documentados presentes; sin porcentajes, sin datos personales excluidos, sin enlaces externos y sin años o tecnologías asignados a proyectos"
+    },
+    {
+      "name": "seo-meta-basica",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "lang=es, título de 65 caracteres, descripción de 173 caracteres, robots=\"noindex, nofollow\""
+    },
+    {
+      "name": "a11y-estructura-encabezados",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Un h1 y 42 encabezados sin saltos de nivel; header, nav, main y footer presentes"
+    },
+    {
+      "name": "navegacion-anclas-internas",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "9 anclas internas resuelven su destino; los 5 enlaces del menú desplazan a su sección"
+    },
+    {
+      "name": "teclado-saltar-contenido-y-foco",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Tab enfoca primero \"Saltar al contenido\"; al activarlo el foco entra en el contenido principal y sigue en \"Ver proyectos\"; el foco visible mide 2 px"
+    },
+    {
+      "name": "navegacion-seccion-activa",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "El enlace de la sección visible recibe aria-current=\"location\""
+    },
+    {
+      "name": "portafolio-busqueda",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "\"morona\" → 2, \"hidrometeorologica\" → 1 (sin tilde), \"zzzz\" → 0 con estado vacío (\"0 proyectos\"), limpiar → 21"
+    },
+    {
+      "name": "portafolio-filtros",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "\"Con contexto documentado\" → 5, \"Turismo\" → 3 (Sistema Web Turístico Morona Santiago, Proyecto DIDE de Turismo para Tungurahua, App Morona Santiago), \"Todos\" → 21; se combina con la búsqueda"
+    },
+    {
+      "name": "portafolio-visor-miniaturas",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/visor-open.png",
+      "detail": "Abre \"Red Hidrometeorológica de Tungurahua\" con la imagen cargada, Escape cierra y el foco regresa al botón"
+    },
+    {
+      "name": "contacto-enlace-y-copia",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Enlace mailto:sistemas@santana.ec correcto; \"Copiar correo\" copia la dirección y confirma (\"Correo copiado\")"
+    },
+    {
+      "name": "consola-y-red-limpia",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Sin errores ni advertencias de consola, errores de script ni solicitudes fallidas durante la sesión de escritorio"
+    },
+    {
+      "name": "fuentes-autolocalizadas",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "3 familias cargadas desde el propio sitio; sin peticiones a terceros; 2 tipografías precargadas y en uso"
+    },
+    {
+      "name": "axe-escritorio-1440",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/axe-desktop-1440.json",
+      "detail": "0 infracciones (WCAG 2.x A/AA y buenas prácticas); 47 reglas aprobadas"
+    },
+    {
+      "name": "axe-visor-abierto",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/axe-dialog.json",
+      "detail": "0 infracciones con el visor abierto; 20 reglas aprobadas"
+    },
+    {
+      "name": "capturas-escritorio",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/desktop-1440x900.png, evidence/desktop-full.png",
+      "detail": "desktop-1440x900.png (viewport inicial) y desktop-full.png (página completa)"
+    },
+    {
+      "name": "layout-sin-desbordes",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Sin desborde horizontal en 11 anchos (320→320, 360→360, 390→390, 414→414, 600→600, 768→768, 900→900, 1024→1024, 1280→1280, 1440→1440, 1920→1920)"
+    },
+    {
+      "name": "layout-objetivos-tactiles",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "320 px: todos ≥ 44 px; 390 px: todos ≥ 44 px"
+    },
+    {
+      "name": "menu-movil",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/mobile-menu-open.png",
+      "detail": "Abre con aria-expanded, Escape lo cierra y devuelve el foco al botón, elegir un enlace lo cierra"
+    },
+    {
+      "name": "axe-movil-390",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/axe-mobile-390.json",
+      "detail": "0 infracciones (WCAG 2.x A/AA y buenas prácticas); 47 reglas aprobadas"
+    },
+    {
+      "name": "capturas-moviles",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/mobile-390x844.png, evidence/mobile-390-full.png, evidence/mobile-320-wide.png",
+      "detail": "mobile-390x844.png, mobile-390-full.png y mobile-320-wide.png"
+    },
+    {
+      "name": "movimiento-reducido",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Todo el contenido es visible sin desplazar; sin desplazamiento suave ni animaciones"
+    },
+    {
+      "name": "sin-javascript",
+      "command": null,
+      "status": "pass",
+      "evidence": "",
+      "detail": "Sin JavaScript: contenido y navegación completos; los controles que lo requieren permanecen ocultos"
+    },
+    {
+      "name": "vista-de-impresion",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/print-view-a4.png, evidence/cv-print.pdf",
+      "detail": "La vista de impresión oculta la interfaz y conserva perfil, trayectoria, formación, competencias y los 21 proyectos"
+    },
+    {
+      "name": "pdf-generado",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/cv-print.pdf",
+      "detail": "PDF válido (169 KB) generado por el navegador"
+    },
+    {
+      "name": "pdf-contenido",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/cv-print.pdf, evidence/print-page-1.png",
+      "detail": "PDF de A4 con 2 páginas; el texto extraído contiene los datos esenciales"
+    },
+    {
+      "name": "ruta-base-subruta",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/base-path-build.log, evidence/base-path-desktop.png",
+      "detail": "Compilado con BASE_PATH=/e/prueba-ruta: 11 recursos servidos bajo la subruta, sin errores; las anclas funcionan"
+    }
+  ],
+  "evidence": [
+    "evidence/astro-check.log",
+    "evidence/axe-desktop-1440.json",
+    "evidence/axe-dialog.json",
+    "evidence/axe-mobile-390.json",
+    "evidence/base-path-build.log",
+    "evidence/base-path-desktop.png",
+    "evidence/build.log",
+    "evidence/cv-print.pdf",
+    "evidence/desktop-1440x900.png",
+    "evidence/desktop-full.png",
+    "evidence/lighthouse.json",
+    "evidence/mobile-320-wide.png",
+    "evidence/mobile-390-full.png",
+    "evidence/mobile-390x844.png",
+    "evidence/mobile-menu-open.png",
+    "evidence/print-page-1.png",
+    "evidence/print-page-2.png",
+    "evidence/print-view-a4.png",
+    "evidence/tests.json",
+    "evidence/tests.log",
+    "evidence/visor-open.png"
+  ],
+  "known_issues": [
+    "La trayectoria publicada llega hasta 2019; no se muestran periodos posteriores porque no constan en la base común.",
+    "16 de los 21 proyectos solo tienen nombre y miniatura en la base común y se muestran como «Sin ficha documentada».",
+    "El filtro por ámbito solo ofrece «Turismo»: es el único ámbito con más de un proyecto respaldado por su nombre.",
+    "El sitio pide no ser indexado (meta robots noindex) por ser una variante experimental.",
+    "No se implementó tema oscuro (opcional).",
+    "Lighthouse se midió contra un servidor local sin compresión: el documento inicial pesa 120 KB en crudo y 24 KB con gzip.",
+    "La revisión del PDF generado requiere poppler-utils; sin ella la prueba queda como no realizada.",
+    "En Astro 7, npm run dev y npm run preview dejan el servidor en segundo plano; se detienen con npx astro dev stop o npx astro preview stop.",
+    "Sin HTTPS, copiar el correo usa un método obsoleto del navegador como respaldo de la API de portapapeles.",
+    "La verificación se hizo solo con Chrome 141 en escritorio, sin dispositivos físicos, otros navegadores ni lectores de pantalla reales.",
+    "human_interventions cuenta las dos veces que el operador reanudó la ejecución tras una pausa; no hubo correcciones ni decisiones del operador.",
+    "elapsed_seconds es tiempo de reloj de pared e incluye dos pausas de espera de unas 8 h 40 min y 43 h 30 min; el tiempo de trabajo efectivo se estima en 4 horas y media.",
+    "El identificador de ejecución se asignó al terminar, al trasladar el experimento a su carpeta. No se dispuso de tokens, costo ni modo de razonamiento; esos campos quedan vacíos."
+  ]
+}

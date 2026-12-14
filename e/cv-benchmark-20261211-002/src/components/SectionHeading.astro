@@ -1,0 +1,15 @@
+---
+interface Props {
+  index: string;
+  title: string;
+  id: string;
+  intro?: string;
+}
+
+const { index, title, id, intro } = Astro.props;
+---
+<div class="section-heading">
+  <p class="section-index" aria-hidden="true"><span>{index}</span></p>
+  <h2 class="section-title" id={id}>{title}</h2>
+  {intro && <p class="section-intro">{intro}</p>}
+</div>

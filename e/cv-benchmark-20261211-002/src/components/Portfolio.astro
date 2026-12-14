@@ -1,0 +1,166 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Icon from './Icon.astro';
+import SectionHeading from './SectionHeading.astro';
+import {
+  areas,
+  printProjectsNote,
+  projectCatalogNote,
+  projectFilters,
+  projects,
+  projectsNote,
+  thumbnailCaption,
+} from '../data/cv';
+
+// Miniaturas originales (src/assets/img/portfolio), optimizadas al compilar.
+const files = import.meta.glob<{ default: ImageMetadata }>('../assets/img/portfolio/*.{jpg,png}', {
+  eager: true,
+});
+const images: Record<string, ImageMetadata> = {};
+for (const [path, mod] of Object.entries(files)) {
+  const key = path.split('/').pop()?.replace(/\.(jpg|png)$/, '');
+  if (key) images[key] = mod.default;
+}
+for (const project of projects) {
+  if (!images[project.image]) throw new Error(`Falta la miniatura "${project.image}".`);
+}
+
+const withContext = projects.filter((project) => project.context).length;
+const catalogOnly = projects.length - withContext;
+const intro = `${projects.length} proyectos publicados: ${withContext} con contexto documentado y ${catalogOnly} de los que solo se conserva el nombre y la miniatura publicada, sin asignar año, tecnologías ni resultados.`;
+const altFor = (name: string) => `Miniatura de ${name} publicada en el CV original`;
+---
+
+<section id="proyectos" class="section" aria-labelledby="proyectos-titulo">
+  <div class="wrap">
+    <SectionHeading index="04" title="Proyectos" id="proyectos-titulo" intro={intro} />
+
+    <div class="portfolio-controls no-print" data-controls data-js-only hidden>
+      <div class="search-field">
+        <label class="sr-only" for="busqueda-proyectos">Buscar proyecto por nombre</label>
+        <Icon name="search" size={18} />
+        <input
+          id="busqueda-proyectos"
+          type="search"
+          placeholder="Buscar por nombre"
+          autocomplete="off"
+          data-search
+          aria-controls="lista-proyectos"
+        />
+      </div>
+      <div class="filter-list" role="group" aria-label="Filtrar proyectos">
+        {
+          projectFilters.map((filter, i) => (
+            <button class="filter-button" type="button" data-filter={filter.id} aria-pressed={i === 0 ? 'true' : 'false'}>
+              {filter.label}
+            </button>
+          ))
+        }
+      </div>
+      <p class="results-count" data-count aria-live="polite">{`${projects.length} proyectos`}</p>
+    </div>
+
+    <div class="portfolio-empty no-print" data-empty>
+      <p>No hay proyectos que coincidan con la búsqueda.</p>
+      <button class="button button--secondary" type="button" data-clear>Limpiar búsqueda y filtros</button>
+    </div>
+
+    <ul class="project-grid reveal" id="lista-proyectos" data-project-grid>
+      {
+        projects.map((project) => {
+          const image = images[project.image];
+          const alt = altFor(project.name);
+          const info = project.context ?? projectCatalogNote;
+          return (
+            <li
+              class:list={['card', 'no-print', { 'card--wide': project.wide }]}
+              data-project
+              data-name={project.name}
+              data-area={project.area ?? 'none'}
+              data-context={project.context ? 'true' : 'false'}
+            >
+              <figure class="card-media">
+                <Image
+                  src={image}
+                  alt={alt}
+                  width={720}
+                  widths={[480, 720, 1080]}
+                  sizes={
+                    project.wide
+                      ? '(min-width: 980px) 42vw, (min-width: 720px) 50vw, 92vw'
+                      : '(min-width: 980px) 30vw, (min-width: 720px) 45vw, 92vw'
+                  }
+                  loading="lazy"
+                  decoding="async"
+                />
+                <button
+                  class="card-zoom"
+                  type="button"
+                  data-zoom
+                  data-js-only
+                  data-title={project.name}
+                  data-note={info}
+                  data-tag={project.area ? areas[project.area] : ''}
+                  aria-label={`Ampliar la miniatura de ${project.name}`}
+                  aria-haspopup="dialog"
+                  hidden
+                >
+                  <Icon name="expand" size={18} />
+                </button>
+                <template data-full>
+                  <Image src={image} alt={alt} width={1280} loading="lazy" decoding="async" />
+                </template>
+              </figure>
+              <div class="card-body">
+                {project.area ? (
+                  <span class="tag">{areas[project.area]}</span>
+                ) : (
+                  <span class="tag tag--muted">Sin ficha documentada</span>
+                )}
+                <h3 class="card-title">{project.name}</h3>
+                {project.context && <p class="card-context">{project.context}</p>}
+                {project.limit && <p class="card-limit">{project.limit}</p>}
+              </div>
+            </li>
+          );
+        })
+      }
+    </ul>
+
+    <p class="note portfolio-note reveal">{projectsNote}</p>
+
+    <!-- Versión imprimible: lista completa, sin depender de interacciones. -->
+    <div class="print-only print-projects">
+      <h3>Proyectos publicados ({projects.length})</h3>
+      <ol>
+        {
+          projects.map((project) => (
+            <li>
+              <strong>{project.name}</strong>
+              {project.area && <span> — {areas[project.area]}</span>}
+            </li>
+          ))
+        }
+      </ol>
+      <p class="note">{printProjectsNote}</p>
+    </div>
+
+    <dialog class="visor no-print" data-visor aria-labelledby="visor-titulo">
+      <div class="visor-box">
+        <div class="visor-bar">
+          <h3 id="visor-titulo" data-visor-title></h3>
+          <button class="icon-button" type="button" data-visor-close aria-label="Cerrar la vista ampliada">
+            <Icon name="close" size={20} />
+          </button>
+        </div>
+        <div class="visor-media" data-visor-media></div>
+        <div class="visor-info">
+          <span class="tag" data-visor-tag hidden></span>
+          <p data-visor-note></p>
+          <p class="visor-caption">{thumbnailCaption}</p>
+        </div>
+      </div>
+    </dialog>
+  </div>
+</section>

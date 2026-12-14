@@ -1,0 +1,204 @@
+---
+/**
+ * Curvas de nivel generadas en tiempo de compilación (marching squares sobre un
+ * campo de elevación sintético). Es un motivo gráfico original: NO representa
+ * un mapa real ni una ubicación concreta.
+ *
+ * El pico principal está en (60 %, 36 %) del lienzo; el retrato del hero se
+ * apoya exactamente ahí (ver `.hero-portrait`).
+ */
+interface Props {
+  class?: string;
+  variant?: 'light' | 'dark';
+  /** Número de iso-líneas. Menos líneas, menos peso del SVG. */
+  levels?: number;
+  /** Separación de la malla, en unidades del lienzo. */
+  step?: number;
+}
+
+const { class: className, variant = 'light', levels = 12, step = 8 } = Astro.props;
+
+const W = 560;
+const H = 600;
+const STEP = step;
+const NX = Math.floor(W / STEP) + 1;
+const NY = Math.floor(H / STEP) + 1;
+
+const peaks = [
+  { x: 0.6 * W, y: 0.36 * H, a: 1.0, s: 0.21 * W },
+  { x: 0.16 * W, y: 0.82 * H, a: 0.72, s: 0.17 * W },
+  { x: 0.92 * W, y: 0.88 * H, a: 0.5, s: 0.13 * W },
+  { x: 0.1 * W, y: 0.1 * H, a: 0.34, s: 0.12 * W },
+];
+
+function field(x: number, y: number): number {
+  let h = 0.05 * Math.sin(x / 61 + 0.7) * Math.cos(y / 53) + 0.04 * Math.sin((x + y) / 97);
+  for (const p of peaks) {
+    const dx = x - p.x;
+    const dy = y - p.y;
+    h += p.a * Math.exp(-(dx * dx + dy * dy) / (2 * p.s * p.s));
+  }
+  return h;
+}
+
+const grid: number[][] = [];
+for (let j = 0; j < NY; j++) {
+  const row: number[] = [];
+  for (let i = 0; i < NX; i++) row.push(field(i * STEP, j * STEP));
+  grid.push(row);
+}
+
+type Pt = [number, number];
+
+function lerp(a: number, b: number, va: number, vb: number, level: number): number {
+  const t = (level - va) / (vb - va);
+  return a + (b - a) * (Number.isFinite(t) ? t : 0.5);
+}
+
+/** Segmentos que cruza una iso-línea `level` en cada celda de la malla. */
+function segments(level: number): Pt[][] {
+  const segs: Pt[][] = [];
+  const add = (...pts: Pt[]) => {
+    for (let k = 0; k + 1 < pts.length; k += 2) segs.push([pts[k], pts[k + 1]]);
+  };
+  for (let j = 0; j < NY - 1; j++) {
+    for (let i = 0; i < NX - 1; i++) {
+      const tl = grid[j][i];
+      const tr = grid[j][i + 1];
+      const br = grid[j + 1][i + 1];
+      const bl = grid[j + 1][i];
+      const x = i * STEP;
+      const y = j * STEP;
+      const c = (tl > level ? 8 : 0) | (tr > level ? 4 : 0) | (br > level ? 2 : 0) | (bl > level ? 1 : 0);
+      if (c === 0 || c === 15) continue;
+      const top: Pt = [lerp(x, x + STEP, tl, tr, level), y];
+      const right: Pt = [x + STEP, lerp(y, y + STEP, tr, br, level)];
+      const bottom: Pt = [lerp(x, x + STEP, bl, br, level), y + STEP];
+      const left: Pt = [x, lerp(y, y + STEP, tl, bl, level)];
+      switch (c) {
+        case 1:
+        case 14:
+          add(left, bottom);
+          break;
+        case 2:
+        case 13:
+          add(bottom, right);
+          break;
+        case 3:
+        case 12:
+          add(left, right);
+          break;
+        case 4:
+        case 11:
+          add(top, right);
+          break;
+        case 5:
+          add(left, top, bottom, right);
+          break;
+        case 6:
+        case 9:
+          add(top, bottom);
+          break;
+        case 7:
+        case 8:
+          add(left, top);
+          break;
+        case 10:
+          add(left, bottom, top, right);
+          break;
+      }
+    }
+  }
+  return segs;
+}
+
+/** Une segmentos contiguos en polilíneas. */
+function chain(segs: Pt[][]): Pt[][] {
+  const key = (p: Pt) => `${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+  const byPoint = new Map<string, number[]>();
+  segs.forEach((s, i) => {
+    for (const p of s) {
+      const k = key(p);
+      const list = byPoint.get(k);
+      if (list) list.push(i);
+      else byPoint.set(k, [i]);
+    }
+  });
+  const used = new Array<boolean>(segs.length).fill(false);
+  const lines: Pt[][] = [];
+  for (let i = 0; i < segs.length; i++) {
+    if (used[i]) continue;
+    used[i] = true;
+    const line: Pt[] = [segs[i][0], segs[i][1]];
+    for (const forward of [true, false]) {
+      for (;;) {
+        const current = forward ? line[line.length - 1] : line[0];
+        const next = (byPoint.get(key(current)) ?? []).find((j) => !used[j]);
+        if (next === undefined) break;
+        used[next] = true;
+        const other = key(segs[next][0]) === key(current) ? segs[next][1] : segs[next][0];
+        if (forward) line.push(other);
+        else line.unshift(other);
+      }
+    }
+    lines.push(line);
+  }
+  return lines;
+}
+
+/**
+ * Codifica la polilínea como un trazado suave (curvas cuadráticas entre puntos
+ * medios). Usa comandos relativos con enteros: cada trazo pasa de ~1,4 KB a una
+ * fracción, sin que se aprecie diferencia al grosor de línea usado.
+ */
+function toPath(line: Pt[]): string {
+  if (line.length < 3) {
+    return line
+      .map((point, index) => `${index === 0 ? 'M' : 'l'}${Math.round(point[0])} ${Math.round(point[1])}`)
+      .join('');
+  }
+
+  // El punto de referencia es el que el navegador tiene acumulado (sin deriva).
+  let currentX = Math.round((line[0][0] + line[1][0]) / 2);
+  let currentY = Math.round((line[0][1] + line[1][1]) / 2);
+  let d = `M${currentX} ${currentY}`;
+
+  for (let i = 1; i < line.length - 1; i++) {
+    const controlX = Math.round(line[i][0] - currentX);
+    const controlY = Math.round(line[i][1] - currentY);
+    const endX = Math.round((line[i][0] + line[i + 1][0]) / 2 - currentX);
+    const endY = Math.round((line[i][1] + line[i + 1][1]) / 2 - currentY);
+    d += `q${controlX} ${controlY} ${endX} ${endY}`;
+    currentX += endX;
+    currentY += endY;
+  }
+
+  const last = line[line.length - 1];
+  return `${d}l${Math.round(last[0] - currentX)} ${Math.round(last[1] - currentY)}`;
+}
+
+const levelValues = Array.from({ length: levels }, (_, k) => 0.1 + (k * 0.88) / Math.max(levels - 1, 1));
+const paths = levelValues.flatMap((level, li) =>
+  chain(segments(level)).map((line) => ({ d: toPath(line), index: li % 4 === 0 })),
+);
+
+// Crucetas de retícula cartográfica (se evita la esquina superior izquierda,
+// donde va la flecha de norte).
+const ticks: string[] = [];
+for (let x = 70; x < W; x += 70) {
+  for (let y = 60; y < H; y += 60) {
+    if (x < 130 && y < 110) continue;
+    ticks.push(`M${x - 4} ${y}h8M${x} ${y - 4}v8`);
+  }
+}
+---
+
+<svg
+  class:list={['contours', `contours--${variant}`, className]}
+  viewBox={`0 0 ${W} ${H}`}
+  aria-hidden="true"
+  focusable="false"
+>
+  <path class="contours-ticks" d={ticks.join('')}></path>
+  {paths.map((path, i) => <path class:list={{ 'is-index': path.index }} d={path.d} pathLength="1" style={`--i:${i}`}></path>)}
+</svg>

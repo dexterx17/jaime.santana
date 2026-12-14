@@ -1,0 +1,294 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Profile from '../components/Profile.astro';
+import Trajectory from '../components/Trajectory.astro';
+import Skills from '../components/Skills.astro';
+import Portfolio from '../components/Portfolio.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import portrait from '../assets/img/jaime.jpg';
+import { identity } from '../data/cv';
+
+const title = `${identity.name} · ${identity.role}`;
+const description =
+  'CV y portafolio de Jaime Santana, ingeniero de sistemas en Ambato, Ecuador: desarrollo web full stack, sistemas a medida, tecnologías geoespaciales y plataformas turísticas.';
+---
+
+<Base title={title} description={description}>
+  <Header />
+
+  <main id="contenido" tabindex="-1">
+    <!-- Cabecera exclusiva de la versión imprimida. -->
+    <div class="print-only print-head">
+      <Image src={portrait} alt="" width={180} widths={[180, 360]} sizes="24mm" loading="eager" />
+      <div>
+        <p class="print-name">{identity.name}</p>
+        <p class="print-role">{identity.role}</p>
+        <p class="print-contact">{identity.location} · {identity.email}</p>
+      </div>
+    </div>
+
+    <Hero />
+    <Profile />
+    <Trajectory />
+    <Skills />
+    <Portfolio />
+    <Contact />
+  </main>
+
+  <Footer />
+</Base>
+
+<script>
+  // Mejora progresiva: sin JavaScript, todo el contenido y la navegación siguen
+  // siendo accesibles; estos scripts solo añaden interacción.
+  function $<T extends Element = Element>(selector: string, context: ParentNode = document): T | null {
+    return context.querySelector<T>(selector);
+  }
+
+  function $$<T extends Element = Element>(selector: string, context: ParentNode = document): T[] {
+    return Array.from(context.querySelectorAll<T>(selector));
+  }
+
+  /** Un fallo en una funcionalidad no debe impedir las demás. */
+  function safe(label: string, run: () => void): void {
+    try {
+      run();
+    } catch (error) {
+      console.error(`[cv] ${label}`, error);
+    }
+  }
+
+  // 1. Aparición progresiva (va primero: nunca debe dejar contenido oculto).
+  safe('reveal', () => {
+    const elements = $$('.reveal');
+    const showAll = () => elements.forEach((element) => element.classList.add('is-visible'));
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    if (reduceMotion.matches || !('IntersectionObserver' in window)) {
+      showAll();
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        }
+      },
+      { rootMargin: '0px 0px -6% 0px', threshold: 0.04 },
+    );
+    elements.forEach((element) => observer.observe(element));
+    window.addEventListener('beforeprint', showAll);
+  });
+
+  // 2. Controles que solo funcionan con JavaScript.
+  safe('js-only', () => {
+    $$<HTMLElement>('[data-js-only]').forEach((element) => {
+      element.hidden = false;
+    });
+  });
+
+  // 3. Imprimir o guardar en PDF.
+  safe('print', () => {
+    $$('[data-print]').forEach((button) => button.addEventListener('click', () => window.print()));
+  });
+
+  // 4. Menú móvil.
+  safe('menu', () => {
+    const header = $<HTMLElement>('[data-header]');
+    const toggle = $<HTMLButtonElement>('[data-menu-toggle]');
+    if (!header || !toggle) return;
+
+    const setOpen = (open: boolean) => {
+      header.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+
+    toggle.addEventListener('click', () => setOpen(!header.classList.contains('is-open')));
+    $$('[data-nav] a').forEach((link) => link.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && header.classList.contains('is-open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener('click', (event) => {
+      const outside = event.target instanceof Node && !header.contains(event.target);
+      if (header.classList.contains('is-open') && outside) setOpen(false);
+    });
+    window.matchMedia('(min-width: 980px)').addEventListener('change', () => setOpen(false));
+  });
+
+  // 5. Sección visible marcada en la navegación.
+  safe('nav-current', () => {
+    const links = $$<HTMLAnchorElement>('[data-nav-link]');
+    if (!('IntersectionObserver' in window) || links.length === 0) return;
+
+    const byId = (id: string) => document.getElementById(id);
+    const targets = links
+      .map((link) => byId((link.getAttribute('href') ?? '').slice(1)))
+      .concat(byId('inicio'))
+      .filter((element): element is HTMLElement => element !== null);
+
+    const mark = (id: string) => {
+      for (const link of links) {
+        if (link.getAttribute('href') === `#${id}`) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const current = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (current) mark(current.target.id);
+      },
+      { rootMargin: '-38% 0px -54% 0px', threshold: [0, 0.25, 0.5, 0.75, 1] },
+    );
+    targets.forEach((target) => observer.observe(target));
+  });
+
+  // 6. Portafolio: búsqueda (sin distinguir tildes) y filtros.
+  safe('portfolio', () => {
+    const search = $<HTMLInputElement>('[data-search]');
+    const cards = $$<HTMLElement>('[data-project]');
+    const buttons = $$<HTMLButtonElement>('[data-filter]');
+    const count = $<HTMLElement>('[data-count]');
+    const empty = $<HTMLElement>('[data-empty]');
+    const clear = $<HTMLButtonElement>('[data-clear]');
+    if (!search || !count || !empty || !clear || cards.length === 0) return;
+
+    const normalize = (value: string) =>
+      value
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+
+    let filter = 'all';
+
+    const apply = () => {
+      const query = normalize(search.value.trim());
+      let visible = 0;
+      for (const card of cards) {
+        const matchesQuery = query === '' || normalize(card.dataset.name ?? '').includes(query);
+        const matchesFilter =
+          filter === 'all' ||
+          (filter === 'context' ? card.dataset.context === 'true' : card.dataset.area === filter.slice(5));
+        const show = matchesQuery && matchesFilter;
+        card.hidden = !show;
+        if (show) visible += 1;
+      }
+      count.textContent = `${visible} ${visible === 1 ? 'proyecto' : 'proyectos'}`;
+      empty.classList.toggle('is-visible', visible === 0);
+    };
+
+    const setFilter = (id: string) => {
+      filter = id;
+      for (const button of buttons) {
+        button.setAttribute('aria-pressed', String(button.dataset.filter === id));
+      }
+    };
+
+    search.addEventListener('input', apply);
+    buttons.forEach((button) =>
+      button.addEventListener('click', () => {
+        setFilter(button.dataset.filter ?? 'all');
+        apply();
+      }),
+    );
+    clear.addEventListener('click', () => {
+      search.value = '';
+      setFilter('all');
+      apply();
+      search.focus();
+    });
+    apply();
+  });
+
+  // 7. Visor de miniaturas ampliadas.
+  safe('visor', () => {
+    const dialog = $<HTMLDialogElement>('[data-visor]');
+    if (!dialog || typeof dialog.showModal !== 'function') return;
+
+    const media = $<HTMLElement>('[data-visor-media]', dialog);
+    const title = $<HTMLElement>('[data-visor-title]', dialog);
+    const note = $<HTMLElement>('[data-visor-note]', dialog);
+    const tag = $<HTMLElement>('[data-visor-tag]', dialog);
+    const closeButton = $<HTMLButtonElement>('[data-visor-close]', dialog);
+    if (!media || !title || !note || !tag || !closeButton) return;
+
+    let trigger: HTMLButtonElement | null = null;
+
+    $$<HTMLButtonElement>('[data-zoom]').forEach((button) =>
+      button.addEventListener('click', () => {
+        const card = button.closest('[data-project]');
+        const full = card ? $<HTMLTemplateElement>('template[data-full]', card)?.content.querySelector('img') : null;
+        media.replaceChildren();
+        if (full) media.append(full.cloneNode(true));
+        title.textContent = button.dataset.title ?? '';
+        note.textContent = button.dataset.note ?? '';
+        tag.textContent = button.dataset.tag ?? '';
+        tag.hidden = !button.dataset.tag;
+        trigger = button;
+        dialog.showModal();
+        closeButton.focus();
+      }),
+    );
+
+    closeButton.addEventListener('click', () => dialog.close());
+    // Clic fuera del panel (sobre el fondo) también cierra.
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      media.replaceChildren();
+      trigger?.focus();
+    });
+  });
+
+  // 8. Copiar el correo de contacto.
+  safe('copy', () => {
+    const status = $<HTMLElement>('[data-copy-status]');
+
+    $$<HTMLButtonElement>('[data-copy]').forEach((button) =>
+      button.addEventListener('click', async () => {
+        const text = button.dataset.copy ?? '';
+        let copied = false;
+        try {
+          await navigator.clipboard.writeText(text);
+          copied = true;
+        } catch {
+          // Respaldo para contextos sin Clipboard API (por ejemplo, HTTP sin certificado).
+          const helper = document.createElement('textarea');
+          helper.value = text;
+          helper.setAttribute('readonly', '');
+          helper.style.position = 'fixed';
+          helper.style.opacity = '0';
+          document.body.append(helper);
+          helper.select();
+          try {
+            copied = document.execCommand('copy');
+          } catch {
+            copied = false;
+          }
+          helper.remove();
+        }
+
+        const message = copied
+          ? (button.dataset.msgCopied ?? 'Correo copiado')
+          : (button.dataset.msgFailed ?? 'No se pudo copiar');
+        const label = $<HTMLElement>('[data-copy-label]', button);
+        if (label) label.textContent = message;
+        if (status) status.textContent = message;
+      }),
+    );
+  });
+</script>

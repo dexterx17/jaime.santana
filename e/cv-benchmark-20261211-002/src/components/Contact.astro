@@ -1,0 +1,49 @@
+---
+import ContourMap from './ContourMap.astro';
+import Icon from './Icon.astro';
+import { contact, identity } from '../data/cv';
+---
+
+<section id="contacto" class="contact on-dark no-print" aria-labelledby="contacto-titulo">
+  <ContourMap variant="dark" levels={8} step={10} />
+  <div class="wrap contact-inner">
+    <div class="reveal">
+      <div class="section-heading">
+        <p class="section-index" aria-hidden="true"><span>05</span></p>
+        <h2 class="section-title" id="contacto-titulo">{contact.title}</h2>
+        <p class="contact-text">{contact.text}</p>
+      </div>
+
+      <div class="contact-email-wrap">
+        <a class="contact-email" href={`mailto:${identity.email}`}>{identity.email}</a>
+        <div class="contact-actions">
+          <button
+            class="button button--on-dark"
+            type="button"
+            data-copy={identity.email}
+            data-msg-copied={contact.copiedLabel}
+            data-msg-failed="No se pudo copiar el correo"
+            data-js-only
+            hidden
+          >
+            <Icon name="copy" size={18} />
+            <span data-copy-label>{contact.copyLabel}</span>
+          </button>
+          <span class="copy-status" role="status" data-copy-status></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-aside reveal" style="--reveal-delay:120ms">
+      <h3>Versión imprimible</h3>
+      <p>{contact.printHint}</p>
+      <div>
+        <button class="button button--on-dark" type="button" data-print data-js-only hidden>
+          <Icon name="print" size={18} />
+          {contact.printLabel}
+        </button>
+      </div>
+      <p class="contact-loc"><Icon name="pin" size={16} />{identity.location}</p>
+    </div>
+  </div>
+</section>

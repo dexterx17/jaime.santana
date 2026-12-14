@@ -1,0 +1,61 @@
+---
+import Icon from './Icon.astro';
+import { contact, identity } from '../data/cv';
+
+const links = [
+  { href: '#perfil', label: 'Perfil' },
+  { href: '#trayectoria', label: 'Trayectoria' },
+  { href: '#competencias', label: 'Competencias' },
+  { href: '#proyectos', label: 'Proyectos' },
+  { href: '#contacto', label: 'Contacto' },
+];
+---
+
+<header class="site-header no-print" data-header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#inicio">
+      <span class="brand-name">{identity.name}</span>
+      <span class="brand-role">{identity.role}</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Principal">
+      <ul class="nav-list" id="menu-principal" data-nav>
+        {
+          links.map((link) => (
+            <li>
+              <a href={link.href} data-nav-link>
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        class="print-button icon-button"
+        type="button"
+        data-print
+        data-js-only
+        hidden
+      >
+        <Icon name="print" size={20} />
+        <span class="print-button-label">{contact.printShortLabel}</span>
+        <span class="print-button-label-long">{contact.printLabel}</span>
+      </button>
+      <button
+        class="menu-toggle"
+        type="button"
+        data-menu-toggle
+        data-js-only
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        hidden
+      >
+        <Icon name="menu" size={20} />
+        <span>Menú</span>
+      </button>
+    </div>
+  </div>
+</header>

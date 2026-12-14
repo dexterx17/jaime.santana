@@ -1,0 +1,34 @@
+---
+import Icon from './Icon.astro';
+import SectionHeading from './SectionHeading.astro';
+import { skillGroups, skillsNote } from '../data/cv';
+---
+
+<section id="competencias" class="section" aria-labelledby="competencias-titulo">
+  <div class="wrap">
+    <SectionHeading index="03" title="Competencias" id="competencias-titulo" intro={skillsNote} />
+    <ul class="skill-groups reveal">
+      {
+        skillGroups.map((group) => (
+          <li
+            class:list={[
+              'skill-group',
+              group.id === 'web' || group.id === 'geo' ? 'skill-group--span-3' : 'skill-group--span-2',
+            ]}
+          >
+            <h3>
+              <Icon name={group.icon} />
+              {group.title}
+            </h3>
+            <p>{group.description}</p>
+            <ul class="chips" aria-label={group.title}>
+              {group.tools.map((tool) => (
+                <li class="chip">{tool}</li>
+              ))}
+            </ul>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

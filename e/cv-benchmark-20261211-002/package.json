@@ -1,0 +1,31 @@
+{
+  "name": "cv-jaime-santana",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CV y portafolio web de Jaime Santana, ingeniero de sistemas (Ambato, Ecuador). Sitio estático.",
+  "engines": {
+    "node": ">=22.23.4",
+    "npm": ">=10.9.0"
+  },
+  "scripts": {
+    "dev": "astro dev --port 4321",
+    "build": "astro build",
+    "preview": "astro preview --port 4321",
+    "check": "astro check",
+    "test": "node tests/run.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "astro": "7.5.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "26.6.12",
+    "playwright": "1.66.0",
+    "typescript": "~5.9.0"
+  }
+}

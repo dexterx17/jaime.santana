@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Caché de Astro
+.astro/
+
+# El artefacto compilado (dist/) SÍ se versiona en esta rama, como en el resto de
+# experimentos del benchmark. Está compilado para la ruta base
+# /e/cv-benchmark-20261211-002/ ; ver README.md.
+
+# Sistema
+.DS_Store
+npm-debug.log*
