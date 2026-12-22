@@ -1,0 +1,66 @@
+
+> cv-jaime-santana@1.0.0 build
+> vite build
+
+vite v8.4.5 building client environment for production...
+transforming...
+✓ 50 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/assets/rusaccents-thumb-DzkMS_C8.webp                               4.22 kB
+dist/assets/el-informativo-thumb-DHtu41Ve.webp                           6.39 kB
+dist/cv.html                                                             9.05 kB │ gzip: 3.06 kB
+dist/assets/beavr-thumb-2RhuShYE.webp                                    9.21 kB
+dist/assets/pacat-thumb-yKZDFiVi.webp                                   10.34 kB
+dist/assets/sistema-gestion-bomberos-thumb-8WN_W7wY.webp                10.56 kB
+dist/assets/jaime-santana-320-D0_Dab5N.webp                             11.60 kB
+dist/assets/sistema-web-turistico-morona-santiago-thumb-BB-fFzCD.webp   11.67 kB
+dist/assets/petgis-thumb-CftrvWoD.webp                                  11.69 kB
+dist/assets/epmc-thumb-BUigqUE5.webp                                    12.11 kB
+dist/assets/rionet-thumb-BNYPnpTx.webp                                  12.84 kB
+dist/assets/beavr-BHYJMTDq.webp                                         13.28 kB
+dist/assets/fireman-v2-thumb-Ba7cfbEL.webp                              14.05 kB
+dist/assets/ibm-plex-mono-400-B6RhGwqP.woff2                            14.64 kB
+dist/assets/ibm-plex-mono-500-DCk7SIos.woff2                            14.90 kB
+dist/assets/proyecto-dide-turismo-tungurahua-thumb-CHi9-0BH.webp        16.91 kB
+dist/assets/rusaccents-B0zsBwow.webp                                    17.67 kB
+dist/assets/red-hidrometeorologica-thumb-CtTSfD1O.webp                  18.32 kB
+dist/assets/pillaro-ciudad-leyenda-thumb-D8xy_kVr.webp                  18.39 kB
+dist/assets/haku-fit-thumb-CM69RipM.webp                                18.67 kB
+dist/assets/fireman-v1-thumb-C0v4ekPZ.webp                              21.81 kB
+dist/assets/el-informativo-B4F61nFR.webp                                21.83 kB
+dist/assets/manrope-400-B6Sd7_ZV.woff2                                  24.53 kB
+dist/assets/exbi-thumb-DALqgzuN.webp                                    25.20 kB
+dist/assets/rankt-thumb-BxLeZOtQ.webp                                   25.64 kB
+dist/assets/nova-network-thumb-D2YPDYVI.webp                            28.44 kB
+dist/assets/sistema-gestion-bomberos-nH2ACWbz.webp                      28.95 kB
+dist/assets/app-morona-santiago-thumb-CRGIEZAf.webp                     30.12 kB
+dist/assets/somec-thumb-BpIXfBj4.webp                                   33.92 kB
+dist/assets/epmc-VMSe0r8H.webp                                          35.26 kB
+dist/assets/wekain-thumb-BZmSSknT.webp                                  35.75 kB
+dist/assets/jaime-santana-F-2Dfmus.webp                                 36.64 kB
+dist/assets/petgis-BM0nKMOH.webp                                        36.88 kB
+dist/assets/sistema-web-turistico-morona-santiago-BMBmEh6I.webp         37.23 kB
+dist/assets/pacat-BE-bKC1b.webp                                         38.38 kB
+dist/assets/rionet-Dg1_o4HS.webp                                        38.87 kB
+dist/assets/app-morona-santiago-x_dW3co0.webp                           40.09 kB
+dist/assets/fireman-v2-CzclrcPd.webp                                    43.19 kB
+dist/assets/proyecto-dide-turismo-tungurahua-CEgxiFlX.webp              50.53 kB
+dist/assets/haku-fit-Bcdy6Zgl.webp                                      52.25 kB
+dist/assets/pillaro-ciudad-leyenda-CQE_w-No.webp                        56.52 kB
+dist/index.html                                                         56.87 kB │ gzip: 9.99 kB
+dist/assets/fireman-v1-8uVZx3CQ.webp                                    64.08 kB
+dist/assets/red-hidrometeorologica-ZkoyZQh7.webp                        65.59 kB
+dist/assets/fraunces-500-CKNOLCeG.woff2                                 67.38 kB
+dist/assets/exbi-DwuvagIc.webp                                          79.39 kB
+dist/assets/wekain-CWdpKBWz.webp                                        81.31 kB
+dist/assets/rankt-Dhm8HO9S.webp                                         81.57 kB
+dist/assets/nova-network-BnYbdO05.webp                                  86.76 kB
+dist/assets/somec-DffMwvmE.webp                                        110.97 kB
+dist/assets/cv-DoVTNZJv.css                                              7.59 kB │ gzip: 2.34 kB
+dist/assets/main-bwgY1VCM.css                                           32.75 kB │ gzip: 7.22 kB
+dist/assets/cv-3KKpNxZv.js                                               0.13 kB │ gzip: 0.14 kB
+dist/assets/modulepreload-polyfill-BonPLR5H.js                           0.64 kB │ gzip: 0.38 kB
+dist/assets/main-BYXeJ08Z.js                                            13.22 kB │ gzip: 4.06 kB
+
+✓ built in 151ms

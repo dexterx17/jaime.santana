@@ -1,0 +1,36 @@
+[WebServer] (node:873323) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:873406) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 21 tests using 1 worker
+
+(node:873458) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[]
+  ✓   1 tests/a11y.spec.js:19:3 › Accesibilidad automatizada (axe-core) › portada sin violaciones WCAG A/AA (1.6s)
+[]
+  ✓   2 tests/a11y.spec.js:26:3 › Accesibilidad automatizada (axe-core) › ficha de proyecto abierta sin violaciones (1.3s)
+[]
+  ✓   3 tests/a11y.spec.js:35:3 › Accesibilidad automatizada (axe-core) › menú móvil abierto sin violaciones (1.2s)
+[]
+  ✓   4 tests/a11y.spec.js:44:3 › Accesibilidad automatizada (axe-core) › CV imprimible sin violaciones (1.2s)
+  ✓   5 tests/deploy.spec.js:53:3 › Montaje en subruta /e/<run-id>/ › HTML y CSS compilados no usan rutas absolutas de raíz (2ms)
+  ✓   6 tests/deploy.spec.js:62:3 › Montaje en subruta /e/<run-id>/ › la aplicación funciona bajo subruta: recursos, ficha, PDF y CV (1.4s)
+  ✓   7 tests/site.spec.js:41:3 › Portada y navegación › carga limpia, metadatos, sin errores y recursos completos (842ms)
+  ✓   8 tests/site.spec.js:82:3 › Portada y navegación › navegación por secciones y enlace activo (1.1s)
+  ✓   9 tests/site.spec.js:89:3 › Portada y navegación › menú móvil accesible con teclado y cierre con Escape (1.1s)
+  ✓  10 tests/site.spec.js:109:3 › Portafolio interactivo › filtros temáticos, búsqueda sin acentos y estado vacío (584ms)
+  ✓  11 tests/site.spec.js:175:3 › Portafolio interactivo › ficha ampliada: apertura, navegación, imagen, foco y Escape (1.8s)
+  ✓  12 tests/site.spec.js:226:3 › Portafolio interactivo › contacto: mailto real y copia al portapapeles (302ms)
+  ✓  13 tests/site.spec.js:245:5 › Responsive, accesibilidad y CV imprimible › sin desbordamiento horizontal a 1440px (1.2s)
+  ✓  14 tests/site.spec.js:245:5 › Responsive, accesibilidad y CV imprimible › sin desbordamiento horizontal a 1024px (1.2s)
+  ✓  15 tests/site.spec.js:245:5 › Responsive, accesibilidad y CV imprimible › sin desbordamiento horizontal a 768px (1.2s)
+  ✓  16 tests/site.spec.js:245:5 › Responsive, accesibilidad y CV imprimible › sin desbordamiento horizontal a 390px (1.2s)
+  ✓  17 tests/site.spec.js:245:5 › Responsive, accesibilidad y CV imprimible › sin desbordamiento horizontal a 320px (1.2s)
+  ✓  18 tests/site.spec.js:278:3 › Responsive, accesibilidad y CV imprimible › navegación por teclado: skip link y foco visible (264ms)
+  ✓  19 tests/site.spec.js:297:3 › Responsive, accesibilidad y CV imprimible › movimiento reducido desactiva animaciones y transiciones (267ms)
+  ✓  20 tests/site.spec.js:306:3 › Responsive, accesibilidad y CV imprimible › vista imprimible y PDF válido (756ms)
+  ✓  21 tests/site.spec.js:346:3 › Responsive, accesibilidad y CV imprimible › impresión de la portada conserva contenido esencial (260ms)
+
+  21 passed (21.8s)
