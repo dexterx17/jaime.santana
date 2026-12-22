@@ -1,0 +1,651 @@
+{
+  "base": "http://127.0.0.1:46305",
+  "capturedAt": "2026-12-22T20:45:29.103Z",
+  "pages": {
+    "homeDesktop": {
+      "domContentLoadedMs": 76,
+      "loadEventMs": 79,
+      "fcpMs": 104,
+      "lcpMs": 104,
+      "cls": 0,
+      "resourceCount": 30,
+      "transferBytes": 647597,
+      "decodedBytes": 638297,
+      "htmlBytes": 56873,
+      "resources": [
+        {
+          "name": "fraunces-500-CKNOLCeG.woff2",
+          "type": "link",
+          "transferBytes": 67680,
+          "durationMs": 5
+        },
+        {
+          "name": "manrope-400-B6Sd7_ZV.woff2",
+          "type": "link",
+          "transferBytes": 24832,
+          "durationMs": 7
+        },
+        {
+          "name": "main-BYXeJ08Z.js",
+          "type": "script",
+          "transferBytes": 13528,
+          "durationMs": 9
+        },
+        {
+          "name": "modulepreload-polyfill-BonPLR5H.js",
+          "type": "other",
+          "transferBytes": 948,
+          "durationMs": 10
+        },
+        {
+          "name": "main-bwgY1VCM.css",
+          "type": "link",
+          "transferBytes": 33051,
+          "durationMs": 5
+        },
+        {
+          "name": "jaime-santana-F-2Dfmus.webp",
+          "type": "img",
+          "transferBytes": 36942,
+          "durationMs": 10
+        },
+        {
+          "name": "app-morona-santiago-thumb-CRGIEZAf.webp",
+          "type": "img",
+          "transferBytes": 30426,
+          "durationMs": 15
+        },
+        {
+          "name": "beavr-thumb-2RhuShYE.webp",
+          "type": "img",
+          "transferBytes": 9518,
+          "durationMs": 16
+        },
+        {
+          "name": "el-informativo-thumb-DHtu41Ve.webp",
+          "type": "img",
+          "transferBytes": 6694,
+          "durationMs": 16
+        },
+        {
+          "name": "epmc-thumb-BUigqUE5.webp",
+          "type": "img",
+          "transferBytes": 12412,
+          "durationMs": 17
+        },
+        {
+          "name": "exbi-thumb-DALqgzuN.webp",
+          "type": "img",
+          "transferBytes": 25504,
+          "durationMs": 18
+        },
+        {
+          "name": "fireman-v1-thumb-C0v4ekPZ.webp",
+          "type": "img",
+          "transferBytes": 22114,
+          "durationMs": 18
+        },
+        {
+          "name": "fireman-v2-thumb-Ba7cfbEL.webp",
+          "type": "img",
+          "transferBytes": 14358,
+          "durationMs": 19
+        },
+        {
+          "name": "haku-fit-thumb-CM69RipM.webp",
+          "type": "img",
+          "transferBytes": 18972,
+          "durationMs": 19
+        },
+        {
+          "name": "nova-network-thumb-D2YPDYVI.webp",
+          "type": "img",
+          "transferBytes": 28742,
+          "durationMs": 19
+        },
+        {
+          "name": "pacat-thumb-yKZDFiVi.webp",
+          "type": "img",
+          "transferBytes": 10646,
+          "durationMs": 20
+        },
+        {
+          "name": "petgis-thumb-CftrvWoD.webp",
+          "type": "img",
+          "transferBytes": 11994,
+          "durationMs": 20
+        },
+        {
+          "name": "pillaro-ciudad-leyenda-thumb-D8xy_kVr.webp",
+          "type": "img",
+          "transferBytes": 18696,
+          "durationMs": 20
+        },
+        {
+          "name": "proyecto-dide-turismo-tungurahua-thumb-CHi9-0BH.webp",
+          "type": "img",
+          "transferBytes": 17218,
+          "durationMs": 21
+        },
+        {
+          "name": "rankt-thumb-BxLeZOtQ.webp",
+          "type": "img",
+          "transferBytes": 25940,
+          "durationMs": 21
+        },
+        {
+          "name": "red-hidrometeorologica-thumb-CtTSfD1O.webp",
+          "type": "img",
+          "transferBytes": 18622,
+          "durationMs": 21
+        },
+        {
+          "name": "rionet-thumb-BNYPnpTx.webp",
+          "type": "img",
+          "transferBytes": 13140,
+          "durationMs": 22
+        },
+        {
+          "name": "rusaccents-thumb-DzkMS_C8.webp",
+          "type": "img",
+          "transferBytes": 4528,
+          "durationMs": 22
+        },
+        {
+          "name": "sistema-gestion-bomberos-thumb-8WN_W7wY.webp",
+          "type": "img",
+          "transferBytes": 10864,
+          "durationMs": 22
+        },
+        {
+          "name": "sistema-web-turistico-morona-santiago-thumb-BB-fFzCD.webp",
+          "type": "img",
+          "transferBytes": 11978,
+          "durationMs": 22
+        },
+        {
+          "name": "somec-thumb-BpIXfBj4.webp",
+          "type": "img",
+          "transferBytes": 34220,
+          "durationMs": 23
+        },
+        {
+          "name": "wekain-thumb-BZmSSknT.webp",
+          "type": "img",
+          "transferBytes": 36052,
+          "durationMs": 23
+        },
+        {
+          "name": "ibm-plex-mono-400-B6RhGwqP.woff2",
+          "type": "css",
+          "transferBytes": 14948,
+          "durationMs": 49
+        },
+        {
+          "name": "ibm-plex-mono-500-DCk7SIos.woff2",
+          "type": "css",
+          "transferBytes": 15204,
+          "durationMs": 49
+        },
+        {
+          "name": "favicon.svg",
+          "type": "other",
+          "transferBytes": 653,
+          "durationMs": 1
+        }
+      ]
+    },
+    "cvDesktop": {
+      "domContentLoadedMs": 24,
+      "loadEventMs": 25,
+      "fcpMs": 44,
+      "lcpMs": 44,
+      "cls": 0,
+      "resourceCount": 7,
+      "transferBytes": 126995,
+      "decodedBytes": 124595,
+      "htmlBytes": 9051,
+      "resources": [
+        {
+          "name": "fraunces-500-CKNOLCeG.woff2",
+          "type": "link",
+          "transferBytes": 67680,
+          "durationMs": 3
+        },
+        {
+          "name": "manrope-400-B6Sd7_ZV.woff2",
+          "type": "link",
+          "transferBytes": 24832,
+          "durationMs": 4
+        },
+        {
+          "name": "cv-3KKpNxZv.js",
+          "type": "script",
+          "transferBytes": 435,
+          "durationMs": 3
+        },
+        {
+          "name": "modulepreload-polyfill-BonPLR5H.js",
+          "type": "other",
+          "transferBytes": 948,
+          "durationMs": 3
+        },
+        {
+          "name": "cv-DoVTNZJv.css",
+          "type": "link",
+          "transferBytes": 7892,
+          "durationMs": 3
+        },
+        {
+          "name": "ibm-plex-mono-500-DCk7SIos.woff2",
+          "type": "css",
+          "transferBytes": 15204,
+          "durationMs": 12
+        },
+        {
+          "name": "favicon.svg",
+          "type": "other",
+          "transferBytes": 653,
+          "durationMs": 5
+        }
+      ]
+    },
+    "homeMobile": {
+      "domContentLoadedMs": 57,
+      "loadEventMs": 60,
+      "fcpMs": 64,
+      "lcpMs": 64,
+      "cls": 0,
+      "resourceCount": 30,
+      "transferBytes": 647597,
+      "decodedBytes": 638297,
+      "htmlBytes": 56873,
+      "resources": [
+        {
+          "name": "fraunces-500-CKNOLCeG.woff2",
+          "type": "link",
+          "transferBytes": 67680,
+          "durationMs": 2
+        },
+        {
+          "name": "manrope-400-B6Sd7_ZV.woff2",
+          "type": "link",
+          "transferBytes": 24832,
+          "durationMs": 6
+        },
+        {
+          "name": "modulepreload-polyfill-BonPLR5H.js",
+          "type": "other",
+          "transferBytes": 948,
+          "durationMs": 5
+        },
+        {
+          "name": "main-BYXeJ08Z.js",
+          "type": "script",
+          "transferBytes": 13528,
+          "durationMs": 6
+        },
+        {
+          "name": "main-bwgY1VCM.css",
+          "type": "link",
+          "transferBytes": 33051,
+          "durationMs": 6
+        },
+        {
+          "name": "jaime-santana-F-2Dfmus.webp",
+          "type": "img",
+          "transferBytes": 36942,
+          "durationMs": 6
+        },
+        {
+          "name": "app-morona-santiago-thumb-CRGIEZAf.webp",
+          "type": "img",
+          "transferBytes": 30426,
+          "durationMs": 6
+        },
+        {
+          "name": "beavr-thumb-2RhuShYE.webp",
+          "type": "img",
+          "transferBytes": 9518,
+          "durationMs": 9
+        },
+        {
+          "name": "el-informativo-thumb-DHtu41Ve.webp",
+          "type": "img",
+          "transferBytes": 6694,
+          "durationMs": 9
+        },
+        {
+          "name": "epmc-thumb-BUigqUE5.webp",
+          "type": "img",
+          "transferBytes": 12412,
+          "durationMs": 9
+        },
+        {
+          "name": "exbi-thumb-DALqgzuN.webp",
+          "type": "img",
+          "transferBytes": 25504,
+          "durationMs": 10
+        },
+        {
+          "name": "fireman-v1-thumb-C0v4ekPZ.webp",
+          "type": "img",
+          "transferBytes": 22114,
+          "durationMs": 10
+        },
+        {
+          "name": "fireman-v2-thumb-Ba7cfbEL.webp",
+          "type": "img",
+          "transferBytes": 14358,
+          "durationMs": 10
+        },
+        {
+          "name": "haku-fit-thumb-CM69RipM.webp",
+          "type": "img",
+          "transferBytes": 18972,
+          "durationMs": 12
+        },
+        {
+          "name": "nova-network-thumb-D2YPDYVI.webp",
+          "type": "img",
+          "transferBytes": 28742,
+          "durationMs": 12
+        },
+        {
+          "name": "pacat-thumb-yKZDFiVi.webp",
+          "type": "img",
+          "transferBytes": 10646,
+          "durationMs": 12
+        },
+        {
+          "name": "petgis-thumb-CftrvWoD.webp",
+          "type": "img",
+          "transferBytes": 11994,
+          "durationMs": 12
+        },
+        {
+          "name": "pillaro-ciudad-leyenda-thumb-D8xy_kVr.webp",
+          "type": "img",
+          "transferBytes": 18696,
+          "durationMs": 12
+        },
+        {
+          "name": "proyecto-dide-turismo-tungurahua-thumb-CHi9-0BH.webp",
+          "type": "img",
+          "transferBytes": 17218,
+          "durationMs": 12
+        },
+        {
+          "name": "rankt-thumb-BxLeZOtQ.webp",
+          "type": "img",
+          "transferBytes": 25940,
+          "durationMs": 13
+        },
+        {
+          "name": "red-hidrometeorologica-thumb-CtTSfD1O.webp",
+          "type": "img",
+          "transferBytes": 18622,
+          "durationMs": 15
+        },
+        {
+          "name": "rionet-thumb-BNYPnpTx.webp",
+          "type": "img",
+          "transferBytes": 13140,
+          "durationMs": 15
+        },
+        {
+          "name": "rusaccents-thumb-DzkMS_C8.webp",
+          "type": "img",
+          "transferBytes": 4528,
+          "durationMs": 15
+        },
+        {
+          "name": "sistema-gestion-bomberos-thumb-8WN_W7wY.webp",
+          "type": "img",
+          "transferBytes": 10864,
+          "durationMs": 15
+        },
+        {
+          "name": "sistema-web-turistico-morona-santiago-thumb-BB-fFzCD.webp",
+          "type": "img",
+          "transferBytes": 11978,
+          "durationMs": 15
+        },
+        {
+          "name": "somec-thumb-BpIXfBj4.webp",
+          "type": "img",
+          "transferBytes": 34220,
+          "durationMs": 16
+        },
+        {
+          "name": "wekain-thumb-BZmSSknT.webp",
+          "type": "img",
+          "transferBytes": 36052,
+          "durationMs": 16
+        },
+        {
+          "name": "ibm-plex-mono-500-DCk7SIos.woff2",
+          "type": "css",
+          "transferBytes": 15204,
+          "durationMs": 37
+        },
+        {
+          "name": "ibm-plex-mono-400-B6RhGwqP.woff2",
+          "type": "css",
+          "transferBytes": 14948,
+          "durationMs": 37
+        },
+        {
+          "name": "favicon.svg",
+          "type": "other",
+          "transferBytes": 653,
+          "durationMs": 1
+        }
+      ]
+    },
+    "home320": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    }
+  },
+  "errors": [],
+  "pdf": {
+    "bytes": 309087,
+    "pages": 1,
+    "pageSize": "594.96 x 841.92 pts (A4)",
+    "renderedPage": "cv-pdf-pagina.png"
+  },
+  "performanceDesktop": {
+    "domContentLoadedMs": 76,
+    "loadEventMs": 79,
+    "fcpMs": 104,
+    "lcpMs": 104,
+    "cls": 0,
+    "resourceCount": 30,
+    "transferBytes": 647597,
+    "decodedBytes": 638297,
+    "htmlBytes": 56873,
+    "resources": [
+      {
+        "name": "fraunces-500-CKNOLCeG.woff2",
+        "type": "link",
+        "transferBytes": 67680,
+        "durationMs": 5
+      },
+      {
+        "name": "manrope-400-B6Sd7_ZV.woff2",
+        "type": "link",
+        "transferBytes": 24832,
+        "durationMs": 7
+      },
+      {
+        "name": "main-BYXeJ08Z.js",
+        "type": "script",
+        "transferBytes": 13528,
+        "durationMs": 9
+      },
+      {
+        "name": "modulepreload-polyfill-BonPLR5H.js",
+        "type": "other",
+        "transferBytes": 948,
+        "durationMs": 10
+      },
+      {
+        "name": "main-bwgY1VCM.css",
+        "type": "link",
+        "transferBytes": 33051,
+        "durationMs": 5
+      },
+      {
+        "name": "jaime-santana-F-2Dfmus.webp",
+        "type": "img",
+        "transferBytes": 36942,
+        "durationMs": 10
+      },
+      {
+        "name": "app-morona-santiago-thumb-CRGIEZAf.webp",
+        "type": "img",
+        "transferBytes": 30426,
+        "durationMs": 15
+      },
+      {
+        "name": "beavr-thumb-2RhuShYE.webp",
+        "type": "img",
+        "transferBytes": 9518,
+        "durationMs": 16
+      },
+      {
+        "name": "el-informativo-thumb-DHtu41Ve.webp",
+        "type": "img",
+        "transferBytes": 6694,
+        "durationMs": 16
+      },
+      {
+        "name": "epmc-thumb-BUigqUE5.webp",
+        "type": "img",
+        "transferBytes": 12412,
+        "durationMs": 17
+      },
+      {
+        "name": "exbi-thumb-DALqgzuN.webp",
+        "type": "img",
+        "transferBytes": 25504,
+        "durationMs": 18
+      },
+      {
+        "name": "fireman-v1-thumb-C0v4ekPZ.webp",
+        "type": "img",
+        "transferBytes": 22114,
+        "durationMs": 18
+      },
+      {
+        "name": "fireman-v2-thumb-Ba7cfbEL.webp",
+        "type": "img",
+        "transferBytes": 14358,
+        "durationMs": 19
+      },
+      {
+        "name": "haku-fit-thumb-CM69RipM.webp",
+        "type": "img",
+        "transferBytes": 18972,
+        "durationMs": 19
+      },
+      {
+        "name": "nova-network-thumb-D2YPDYVI.webp",
+        "type": "img",
+        "transferBytes": 28742,
+        "durationMs": 19
+      },
+      {
+        "name": "pacat-thumb-yKZDFiVi.webp",
+        "type": "img",
+        "transferBytes": 10646,
+        "durationMs": 20
+      },
+      {
+        "name": "petgis-thumb-CftrvWoD.webp",
+        "type": "img",
+        "transferBytes": 11994,
+        "durationMs": 20
+      },
+      {
+        "name": "pillaro-ciudad-leyenda-thumb-D8xy_kVr.webp",
+        "type": "img",
+        "transferBytes": 18696,
+        "durationMs": 20
+      },
+      {
+        "name": "proyecto-dide-turismo-tungurahua-thumb-CHi9-0BH.webp",
+        "type": "img",
+        "transferBytes": 17218,
+        "durationMs": 21
+      },
+      {
+        "name": "rankt-thumb-BxLeZOtQ.webp",
+        "type": "img",
+        "transferBytes": 25940,
+        "durationMs": 21
+      },
+      {
+        "name": "red-hidrometeorologica-thumb-CtTSfD1O.webp",
+        "type": "img",
+        "transferBytes": 18622,
+        "durationMs": 21
+      },
+      {
+        "name": "rionet-thumb-BNYPnpTx.webp",
+        "type": "img",
+        "transferBytes": 13140,
+        "durationMs": 22
+      },
+      {
+        "name": "rusaccents-thumb-DzkMS_C8.webp",
+        "type": "img",
+        "transferBytes": 4528,
+        "durationMs": 22
+      },
+      {
+        "name": "sistema-gestion-bomberos-thumb-8WN_W7wY.webp",
+        "type": "img",
+        "transferBytes": 10864,
+        "durationMs": 22
+      },
+      {
+        "name": "sistema-web-turistico-morona-santiago-thumb-BB-fFzCD.webp",
+        "type": "img",
+        "transferBytes": 11978,
+        "durationMs": 22
+      },
+      {
+        "name": "somec-thumb-BpIXfBj4.webp",
+        "type": "img",
+        "transferBytes": 34220,
+        "durationMs": 23
+      },
+      {
+        "name": "wekain-thumb-BZmSSknT.webp",
+        "type": "img",
+        "transferBytes": 36052,
+        "durationMs": 23
+      },
+      {
+        "name": "ibm-plex-mono-400-B6RhGwqP.woff2",
+        "type": "css",
+        "transferBytes": 14948,
+        "durationMs": 49
+      },
+      {
+        "name": "ibm-plex-mono-500-DCk7SIos.woff2",
+        "type": "css",
+        "transferBytes": 15204,
+        "durationMs": 49
+      },
+      {
+        "name": "favicon.svg",
+        "type": "other",
+        "transferBytes": 653,
+        "durationMs": 1
+      }
+    ]
+  }
+}

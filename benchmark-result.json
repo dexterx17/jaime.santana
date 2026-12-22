@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "run_id": null,
+  "provider": "opencode-go",
+  "model": "deepseek-v4.1-flash",
+  "agent_tool": "OpenCode",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (ES modules)",
+    "Vite 8.4.5",
+    "Playwright 1.66.1",
+    "@axe-core/playwright 4.14.1"
+  ],
+  "install_command": "npm ci",
+  "dev_command": "npm run dev",
+  "build_command": "npm run build",
+  "test_command": "npm test",
+  "artifact_path": "dist",
+  "port": 5173,
+  "base_path_supported": true,
+  "started_at": "2026-12-22T20:27:45Z",
+  "ended_at": "2026-12-22T20:47:56Z",
+  "elapsed_seconds": 1211,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 0,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "Suite Playwright: carga, navegación, filtros, búsqueda, ficha modal, contacto, responsive 1440/1024/768/390/320, teclado, movimiento reducido, impresión y PDF",
+      "command": "npm test",
+      "status": "passed",
+      "evidence": "evidence/tests.log"
+    },
+    {
+      "name": "Auditoría automatizada axe-core WCAG 2.0/2.1 A/AA en portada, ficha abierta, menú móvil y CV imprimible",
+      "command": "npm test",
+      "status": "passed",
+      "evidence": "evidence/test-results.json"
+    },
+    {
+      "name": "Montaje bajo subruta /e/demo-run/ con recursos, ficha, CV y PDF",
+      "command": "npm test",
+      "status": "passed",
+      "evidence": "evidence/test-results.json"
+    },
+    {
+      "name": "Generación y validación de PDF A4 de una página desde cv.html",
+      "command": "npm run test:pdf",
+      "status": "passed",
+      "evidence": "evidence/cv-jaime-santana.pdf"
+    },
+    {
+      "name": "Capturas reales de escritorio, móvil, 320 px, menú, filtro, ficha, impresión y métricas de laboratorio",
+      "command": "npm run evidence",
+      "status": "passed",
+      "evidence": "evidence/capture-log.json"
+    }
+  ],
+  "evidence": [
+    "evidence/desktop-1440x900.png",
+    "evidence/desktop-full.png",
+    "evidence/mobile-390x844.png",
+    "evidence/mobile-full.png",
+    "evidence/mobile-320x640.png",
+    "evidence/mobile-menu.png",
+    "evidence/portfolio-filtro-turismo.png",
+    "evidence/proyecto-dialogo.png",
+    "evidence/cv-imprimible.png",
+    "evidence/cv-impresion.png",
+    "evidence/cv-pdf-pagina.png",
+    "evidence/cv-jaime-santana.pdf",
+    "evidence/build.log",
+    "evidence/tests.log",
+    "evidence/test-results.json",
+    "evidence/capture-log.json"
+  ],
+  "known_issues": [
+    "La base común no documenta año, tecnologías, rol, cliente ni resultados por proyecto; las fichas indican el alcance disponible y no infieren datos faltantes.",
+    "No se incluyeron enlaces externos por proyecto ni redes sociales porque no están en la base común congelada; el único canal de contacto es sistemas@santana.ec.",
+    "Las métricas de rendimiento son mediciones de laboratorio local con Chrome headless; no se ejecutó Lighthouse ni pruebas en dispositivos físicos o navegadores distintos de Chrome.",
+    "El PDF generado por Chrome no es etiquetado PDF/UA; la accesibilidad se verificó con axe-core y pruebas de teclado en la versión HTML, sin auditoría manual WCAG integral.",
+    "El botón de copiar correo depende de la API de portapapeles o del fallback execCommand; si ambos están bloqueados se muestra el correo para copia manual."
+  ]
+}

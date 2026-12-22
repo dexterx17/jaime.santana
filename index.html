@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jaime Santana — Desarrollador full stack, web y geoespacial | Ambato, Ecuador</title>
+    <meta name="description" content="Portafolio y CV de Jaime Santana, ingeniero en Sistemas Computacionales e Informáticos de Ambato, Ecuador: desarrollo full stack, sistemas web a medida, información geoespacial, turismo y experiencias gamificadas.">
+    <meta name="author" content="Jaime Santana">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f3eee4">
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_EC">
+    <meta property="og:title" content="Jaime Santana — Software, territorio y datos">
+    <meta property="og:description" content="Desarrollador full stack en Ambato, Ecuador. Sistemas web a medida, información geoespacial, plataformas turísticas y experiencias gamificadas.">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <script>document.documentElement.classList.replace('no-js', 'js');</script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jaime Santana",
+        "jobTitle": "Desarrollador full stack",
+        "description": "Ingeniero en Sistemas Computacionales e Informáticos con experiencia en desarrollo web a medida, información geoespacial, plataformas turísticas y experiencias gamificadas.",
+        "email": "mailto:sistemas@santana.ec",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ambato", "addressCountry": "EC" },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Técnica de Ambato — FISEI"
+        },
+        "knowsAbout": [
+          "Desarrollo web full stack",
+          "Sistemas de información geográfica",
+          "Plataformas turísticas",
+          "Gamificación",
+          "Bases de datos"
+        ]
+      }
+    </script>
+    <link rel="preload" href="./src/assets/fonts/fraunces-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./src/assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./src/styles/main.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
+      <div class="header-inner container">
+        <a class="brand" href="#inicio">
+          <span class="brand__mark" aria-hidden="true">JS</span>
+          <span class="brand__text">
+            <strong>Jaime Santana</strong>
+            <span>Portafolio · CV</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="sr-only">Abrir menú de navegación</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Navegación principal" data-nav>
+          <ul class="site-nav__list">
+            <li><a href="#perfil" data-nav-link>Perfil</a></li>
+            <li><a href="#trayectoria" data-nav-link>Trayectoria</a></li>
+            <li><a href="#capacidades" data-nav-link>Capacidades</a></li>
+            <li><a href="#proyectos" data-nav-link>Proyectos</a></li>
+            <li><a href="#contacto" data-nav-link>Contacto</a></li>
+          </ul>
+          <a class="btn btn--small btn--ink site-nav__cta" href="./cv.html">CV imprimible</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <!-- 00 · HERO -->
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__contours" aria-hidden="true">
+          <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M-80 640C120 520 200 620 360 520S600 340 790 420s260 20 430-80 300-60 420-10"/>
+              <path d="M-80 690C130 570 220 670 380 570S620 390 810 470s270 20 440-80 290-50 420 0"/>
+              <path d="M-80 740C140 620 240 720 400 620S640 440 830 520s280 20 450-80 280-40 420 10"/>
+              <path d="M-80 790C150 670 260 770 420 670S660 490 850 570s290 20 460-80 270-30 420 20"/>
+              <path d="M-80 840C160 720 280 820 440 720S680 540 870 620s300 20 470-80 260-20 420 30"/>
+              <path d="M-80 590C110 470 180 570 340 470S580 290 770 370s250 20 420-80 310-70 440-20"/>
+              <path d="M-80 540C100 420 160 520 320 420S560 240 750 320s240 20 410-80 320-80 450-30"/>
+              <path d="M-80 490C90 370 140 470 300 370S540 190 730 270s230 20 400-80 330-90 460-40"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Ambato, Ecuador · Ingeniería en Sistemas</p>
+            <h1 id="hero-title" class="hero__title">
+              <span class="hero__name">Jaime <br>Santana</span>
+              <span class="hero__line">Software con <em>contexto</em> para problemas reales.</span>
+            </h1>
+            <p class="hero__role">
+              Desarrollador full stack · Sistemas web a medida, información geoespacial y experiencias para turismo.
+            </p>
+            <p class="hero__lede">
+              Ingeniero en Sistemas Computacionales e Informáticos. Construyo herramientas que ordenan procesos,
+              traducen datos territoriales en decisiones y acercan la tecnología a las personas.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#proyectos">
+                Explorar proyectos
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#contacto">Contacto</a>
+              <a class="text-link" href="./assets/cv-jaime-santana.pdf" download>
+                Descargar CV (PDF)
+                <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4L6 9M4 16h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <dl class="hero__facts">
+              <div>
+                <dt>Formación</dt>
+                <dd>Ing. en Sistemas Computacionales e Informáticos, UTA (2009–2017)</dd>
+              </div>
+              <div>
+                <dt>Experiencia documentada</dt>
+                <dd>HGPT Tungurahua · ESPE–CEDIA · Cámara de Turismo de Pastaza</dd>
+              </div>
+              <div>
+                <dt>Enfoque</dt>
+                <dd>Web a medida · SIG · Turismo · Gamificación</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero__visual">
+            <div class="portrait-frame">
+              <div class="portrait-frame__contours" aria-hidden="true">
+                <svg viewBox="0 0 400 480" preserveAspectRatio="none" focusable="false">
+                  <g fill="none" stroke="currentColor" stroke-width="1">
+                    <path d="M-20 120c80-60 130 20 200-30s120-70 240-30"/>
+                    <path d="M-20 160c80-60 130 20 200-30s120-70 240-30"/>
+                    <path d="M-20 200c80-60 130 20 200-30s120-70 240-30"/>
+                    <path d="M-20 380c70 30 140-30 210-10s110 40 230-10"/>
+                    <path d="M-20 420c70 30 140-30 210-10s110 40 230-10"/>
+                    <path d="M-20 460c70 30 140-30 210-10s110 40 230-10"/>
+                  </g>
+                </svg>
+              </div>
+              <picture>
+                <source type="image/webp" srcset="./src/assets/img/jaime-santana-320.webp 320w, ./src/assets/img/jaime-santana.webp 640w" sizes="(max-width: 860px) 70vw, 380px">
+                <img src="./src/assets/img/jaime-santana.webp" width="640" height="640" alt="Retrato de Jaime Santana, fotografía tomada del CV original" fetchpriority="high" decoding="async">
+              </picture>
+              <figcaption class="portrait-frame__caption">
+                <span>Fotografía del CV original</span>
+                <span>Ambato · Ecuador</span>
+              </figcaption>
+            </div>
+            <div class="hero__index" aria-label="Resumen de especialidades">
+              <span>Web a medida</span>
+              <span>Información geoespacial</span>
+              <span>Turismo y gamificación</span>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- FRANJA DE PILARES -->
+      <div class="pillars" aria-label="Líneas de trabajo">
+        <div class="container pillars__grid">
+          <article class="pillar">
+            <span class="pillar__num">01</span>
+            <h2 class="pillar__title">Sistemas web a medida</h2>
+            <p>Soluciones personalizadas para ordenar y optimizar procesos organizacionales.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">02</span>
+            <h2 class="pillar__title">Información geoespacial</h2>
+            <p>SIG en la web, servicios cartográficos y gestión de información del territorio.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar__num">03</span>
+            <h2 class="pillar__title">Turismo y experiencias</h2>
+            <p>Plataformas turísticas, inventarios y experiencias digitales gamificadas.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- 01 · PERFIL -->
+      <section class="section" id="perfil" aria-labelledby="perfil-title">
+        <div class="container section__grid">
+          <div class="section__aside">
+            <p class="section__label"><span>01</span> Perfil</p>
+            <h2 id="perfil-title" class="section__title">De la ecología al software: sistemas que optimizan procesos.</h2>
+            <p class="section__note">
+              Información profesional basada en la base común del CV, con corte a diciembre de 2026.
+            </p>
+          </div>
+
+          <div class="section__body">
+            <div class="prose prose--lead">
+              <p>
+                Soy <strong>Jaime Santana</strong>, ingeniero en Sistemas Computacionales e Informáticos por la
+                Universidad Técnica de Ambato. Antes de culminar la ingeniería estudié dos años de ecoturismo en la
+                Universidad Ecológica Amazónica de Puyo, una etapa que conectó mi interés por la naturaleza y el
+                turismo con el desarrollo de software.
+              </p>
+              <p>
+                Mi trabajo reúne <strong>desarrollo full stack</strong>, sistemas web a medida, tecnologías
+                geoespaciales, plataformas turísticas y experiencias gamificadas. He colaborado en plataformas
+                turísticas para Tungurahua, Pastaza y Morona Santiago, en el GeoPortal provincial del
+                Honorable Gobierno Provincial de Tungurahua y en investigación aplicada en ESPE–CEDIA.
+              </p>
+              <p>
+                Me interesa optimizar procesos, cuidar la calidad del software y seguir aprendiendo para construir
+                herramientas verdaderamente útiles para organizaciones y personas.
+              </p>
+            </div>
+
+            <div class="profile-grid">
+              <div class="profile-card">
+                <h3 class="h3-small">Trayectoria en breve</h3>
+                <ol class="mini-timeline">
+                  <li><span class="mini-timeline__year">2009</span><span>Cámara de Turismo de Pastaza · Técnico de sistemas</span></li>
+                  <li><span class="mini-timeline__year">2013–2017</span><span>HGPT Tungurahua · Desarrollador GeoPortal</span></li>
+                  <li><span class="mini-timeline__year">2018–2019</span><span>ESPE–CEDIA · Ayudante de investigación</span></li>
+                </ol>
+                <p class="fine-print">
+                  No se declaran cargos posteriores a 2019 ni disponibilidad laboral actual: no forman parte de la
+                  información documentada.
+                </p>
+              </div>
+              <div class="profile-card profile-card--accent">
+                <h3 class="h3-small">Cómo trabajo</h3>
+                <ul class="check-list">
+                  <li>Traducir necesidades organizacionales en sistemas claros.</li>
+                  <li>Pensar el territorio y los datos como parte del producto.</li>
+                  <li>Priorizar calidad, mantenibilidad y utilidad real.</li>
+                  <li>Aprender de forma continua y colaborar en equipo.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="specialties">
+              <h3 class="h3-block">Ámbitos de especialidad</h3>
+              <div class="specialty-grid">
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">A</span>
+                  <h4>Sistemas web personalizados</h4>
+                  <p>Soluciones web a medida para procesos y gestión organizacional.</p>
+                </article>
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">B</span>
+                  <h4>Información geoespacial</h4>
+                  <p>Sistemas de información geográfica en la web y gestión de datos espaciales.</p>
+                </article>
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">C</span>
+                  <h4>Turismo e inventarios</h4>
+                  <p>Soluciones orientadas al turismo, su promoción y sus inventarios.</p>
+                </article>
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">D</span>
+                  <h4>Experiencias gamificadas</h4>
+                  <p>Diseño de experiencias gamificadas como parte de productos y plataformas digitales.</p>
+                </article>
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">E</span>
+                  <h4>Presencia digital</h4>
+                  <p>Páginas web para marcas personales, organizaciones y proyectos.</p>
+                </article>
+                <article class="specialty-card">
+                  <span class="specialty-card__num" aria-hidden="true">F</span>
+                  <h4>Aplicaciones móviles</h4>
+                  <p>Aplicaciones híbridas desarrolladas a medida para necesidades concretas.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · TRAYECTORIA -->
+      <section class="section section--tint" id="trayectoria" aria-labelledby="trayectoria-title">
+        <div class="container section__grid">
+          <div class="section__aside">
+            <p class="section__label"><span>02</span> Trayectoria</p>
+            <h2 id="trayectoria-title" class="section__title">Experiencia y formación documentadas.</h2>
+            <p class="section__note">
+              Períodos, cargos y responsabilidades tal como constan en la base común. No se infieren funciones,
+              continuidad contractual ni cargos posteriores a 2019.
+            </p>
+          </div>
+
+          <div class="section__body">
+            <div class="resume-columns">
+              <div class="resume-block">
+                <h3 class="h3-block">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 12h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                  Experiencia profesional
+                </h3>
+                <ol class="timeline">
+                  <li class="timeline__item">
+                    <p class="timeline__period">2018–2019</p>
+                    <h4 class="timeline__role">Ayudante de investigación</h4>
+                    <p class="timeline__org">ESPE – CEDIA</p>
+                    <ul class="timeline__bullets">
+                      <li>Desarrollo de un canal de comunicación con WebSockets para teleoperación.</li>
+                      <li>Implementación de un sistema web para recolección, procesamiento y visualización de información turística de la Zona 3 de Ecuador.</li>
+                      <li>Coordinación de tareas y asesoría a los integrantes del equipo de desarrollo.</li>
+                    </ul>
+                  </li>
+                  <li class="timeline__item">
+                    <p class="timeline__period">2013–2017</p>
+                    <h4 class="timeline__role">Desarrollador GeoPortal</h4>
+                    <p class="timeline__org">Honorable Gobierno Provincial de Tungurahua</p>
+                    <ul class="timeline__bullets">
+                      <li>Desarrollo del portal provincial de recursos naturales.</li>
+                      <li>Configuración y despliegue de servicios cartográficos WMS y WFS.</li>
+                      <li>Implementación del sistema asociado al monitoreo hidrometeorológico de la provincia.</li>
+                    </ul>
+                  </li>
+                  <li class="timeline__item">
+                    <p class="timeline__period">2009</p>
+                    <h4 class="timeline__role">Técnico de sistemas</h4>
+                    <p class="timeline__org">Cámara de Turismo de Pastaza</p>
+                    <ul class="timeline__bullets">
+                      <li>Soporte técnico.</li>
+                      <li>Mantenimiento del sitio web institucional.</li>
+                      <li>Difusión de información turística.</li>
+                    </ul>
+                  </li>
+                </ol>
+              </div>
+
+              <div class="resume-block">
+                <h3 class="h3-block">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5-9-5zm3 3.5V17c3 2.5 9 2.5 12 0v-4.5M21 9v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+                  Educación
+                </h3>
+                <ol class="edu-list">
+                  <li class="edu-card">
+                    <p class="edu-card__period">2009–2017</p>
+                    <h4>Ingeniería en Sistemas Computacionales e Informáticos</h4>
+                    <p class="edu-card__org">FISEI · Universidad Técnica de Ambato</p>
+                  </li>
+                  <li class="edu-card">
+                    <p class="edu-card__period">2002–2007</p>
+                    <h4>Bachillerato técnico en turismo con especialización comercial turística</h4>
+                    <p class="edu-card__org">Colegio Técnico Provincia de Pastaza</p>
+                  </li>
+                  <li class="edu-card edu-card--muted">
+                    <p class="edu-card__period">Sin fechas verificadas</p>
+                    <h4>Estudios de ecoturismo · dos años</h4>
+                    <p class="edu-card__org">Universidad Ecológica Amazónica, Puyo</p>
+                    <p class="edu-card__detail">
+                      Etapa previa a la culminación de la ingeniería. No se consigna título concluido en esta formación.
+                    </p>
+                  </li>
+                </ol>
+                <div class="source-note">
+                  <p><strong>Fuente:</strong> base común del CV, corte diciembre de 2026. Los estudios de ecoturismo no se presentan como título ni los proyectos del catálogo reciben fechas, tecnologías o clientes por inferencia.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 · CAPACIDADES -->
+      <section class="section" id="capacidades" aria-labelledby="capacidades-title">
+        <div class="container section__grid">
+          <div class="section__aside">
+            <p class="section__label"><span>03</span> Capacidades</p>
+            <h2 id="capacidades-title" class="section__title">Tecnologías agrupadas por capacidad, no por porcentajes.</h2>
+            <p class="section__note">
+              Herramientas mencionadas en el CV público. No acreditan certificaciones ni niveles actuales de dominio;
+              por eso no se muestran barras de progreso ni puntuaciones.
+            </p>
+          </div>
+
+          <div class="section__body">
+            <div class="skills-grid">
+              <article class="skill-card">
+                <header class="skill-card__head">
+                  <span class="skill-card__num">01</span>
+                  <h3>Desarrollo web y software</h3>
+                </header>
+                <p class="skill-card__desc">Construcción de aplicaciones y sitios web a medida, desde la interfaz hasta la lógica de servidor.</p>
+                <ul class="chip-list" aria-label="Tecnologías de desarrollo web">
+                  <li class="chip">PHP / Laravel</li>
+                  <li class="chip">JavaScript</li>
+                  <li class="chip">HTML</li>
+                  <li class="chip">CSS</li>
+                  <li class="chip">Vue</li>
+                  <li class="chip">jQuery</li>
+                  <li class="chip">D3</li>
+                  <li class="chip">Node.js</li>
+                  <li class="chip">Python</li>
+                  <li class="chip">WordPress / CMS</li>
+                </ul>
+                <p class="skill-card__extra"><strong>Otros entornos:</strong> Java, .NET / C#, Dart.</p>
+              </article>
+
+              <article class="skill-card">
+                <header class="skill-card__head">
+                  <span class="skill-card__num">02</span>
+                  <h3>Datos y persistencia</h3>
+                </header>
+                <p class="skill-card__desc">Modelado y gestión de información para sistemas transaccionales y aplicaciones web.</p>
+                <ul class="chip-list" aria-label="Bases de datos">
+                  <li class="chip">PostgreSQL</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">SQL Server</li>
+                  <li class="chip">MongoDB</li>
+                </ul>
+              </article>
+
+              <article class="skill-card">
+                <header class="skill-card__head">
+                  <span class="skill-card__num">03</span>
+                  <h3>Información geoespacial</h3>
+                </header>
+                <p class="skill-card__desc">Servicios cartográficos, publicación de mapas y visualización de información territorial.</p>
+                <ul class="chip-list" aria-label="Tecnologías geoespaciales">
+                  <li class="chip">WMS</li>
+                  <li class="chip">WFS</li>
+                  <li class="chip">MapServer</li>
+                  <li class="chip">QGIS</li>
+                  <li class="chip">Mapbender</li>
+                  <li class="chip">Leaflet</li>
+                  <li class="chip">CesiumJS</li>
+                  <li class="chip">Google Maps</li>
+                </ul>
+              </article>
+
+              <article class="skill-card">
+                <header class="skill-card__head">
+                  <span class="skill-card__num">04</span>
+                  <h3>Colaboración y dominio</h3>
+                </header>
+                <p class="skill-card__desc">Trabajo con equipos multidisciplinarios y foco en problemas de turismo, territorio y procesos.</p>
+                <ul class="chip-list" aria-label="Herramientas y enfoques">
+                  <li class="chip">Git</li>
+                  <li class="chip">Plataformas turísticas</li>
+                  <li class="chip">Inventarios turísticos</li>
+                  <li class="chip">Gamificación</li>
+                  <li class="chip">Apps híbridas</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 · PROYECTOS -->
+      <section class="section section--tint" id="proyectos" aria-labelledby="proyectos-title">
+        <div class="container">
+          <div class="portfolio-head">
+            <div>
+              <p class="section__label"><span>04</span> Proyectos</p>
+              <h2 id="proyectos-title" class="section__title">Catálogo de proyectos publicados.</h2>
+            </div>
+            <div class="portfolio-head__intro">
+              <p>
+                <strong>21 proyectos</strong> del catálogo público. La información disponible se limita al nombre y a la
+                imagen de catálogo; solo algunos admiten contexto adicional documentado. Las etiquetas temáticas son
+                orientativas y no fusionan proyectos distintos.
+              </p>
+            </div>
+          </div>
+
+          <div class="portfolio-controls">
+            <div class="search-field">
+              <label for="project-search">Buscar proyecto por nombre</label>
+              <div class="search-field__input">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                <input id="project-search" type="search" placeholder="Ej. PETGIS, RankTT, Morona…" autocomplete="off" data-project-search aria-controls="project-grid">
+              </div>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filtrar proyectos por temática">
+              <button class="filter-btn is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>21</span></button>
+              <button class="filter-btn" type="button" data-filter="turismo" aria-pressed="false">Turismo <span>3</span></button>
+              <button class="filter-btn" type="button" data-filter="geoespacial" aria-pressed="false">Geoespacial <span>2</span></button>
+              <button class="filter-btn" type="button" data-filter="bomberos" aria-pressed="false">Bomberos <span>3</span></button>
+            </div>
+            <div class="portfolio-status">
+              <p id="project-count" class="project-count" role="status" aria-live="polite" data-project-count>21 proyectos</p>
+              <button class="text-btn" type="button" data-project-reset hidden>Limpiar filtros</button>
+            </div>
+          </div>
+          <p class="portfolio-disclaimer">
+            Filtros temáticos: <em>Turismo</em>, <em>Geoespacial</em> y <em>Bomberos</em> agrupan solo proyectos cuyo nombre
+            o contexto documentado permite una asociación evidente. El resto permanece en «Todos» y se explora con el
+            buscador. Sin fechas, tecnologías, clientes ni resultados asignados por inferencia.
+          </p>
+
+          <ul class="project-grid" id="project-grid" data-project-grid>
+            <li class="project-card" data-project-card data-id="app-morona-santiago" data-title="App Morona Santiago" data-groups="turismo">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/app-morona-santiago-thumb.webp" width="640" height="518" decoding="async" alt="Miniatura de catálogo del proyecto App Morona Santiago">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Turismo</span>
+                  <h3 class="project-card__title">App Morona Santiago</h3>
+                  <p class="project-card__note">Aplicación asociada al turismo de Morona Santiago.</p>
+                  <button class="card-btn" type="button" data-project-open="app-morona-santiago" aria-label="Ver ficha de App Morona Santiago">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="beavr" data-title="BEAVR" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/beavr-thumb.webp" width="640" height="410" decoding="async" alt="Miniatura de catálogo del proyecto BEAVR">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">BEAVR</h3>
+                  <button class="card-btn" type="button" data-project-open="beavr" aria-label="Ver ficha de BEAVR">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="el-informativo" data-title="El Informativo" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/el-informativo-thumb.webp" width="640" height="308" decoding="async" alt="Miniatura de catálogo del proyecto El Informativo">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">El Informativo</h3>
+                  <button class="card-btn" type="button" data-project-open="el-informativo" aria-label="Ver ficha de El Informativo">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="epmc" data-title="EPMC" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/epmc-thumb.webp" width="640" height="340" decoding="async" alt="Miniatura de catálogo del proyecto EPMC">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">EPMC</h3>
+                  <button class="card-btn" type="button" data-project-open="epmc" aria-label="Ver ficha de EPMC">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="exbi" data-title="EXBI" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/exbi-thumb.webp" width="640" height="342" decoding="async" alt="Miniatura de catálogo del proyecto EXBI">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">EXBI</h3>
+                  <button class="card-btn" type="button" data-project-open="exbi" aria-label="Ver ficha de EXBI">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="fireman-v1" data-title="Fireman v1" data-groups="bomberos">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/fireman-v1-thumb.webp" width="640" height="340" decoding="async" alt="Miniatura de catálogo del proyecto Fireman v1">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Bomberos</span>
+                  <h3 class="project-card__title">Fireman v1</h3>
+                  <p class="project-card__note">Ficha independiente de Fireman V2 y del Sistema de Gestión Bomberos.</p>
+                  <button class="card-btn" type="button" data-project-open="fireman-v1" aria-label="Ver ficha de Fireman v1">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="fireman-v2" data-title="Fireman V2" data-groups="bomberos">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/fireman-v2-thumb.webp" width="640" height="361" decoding="async" alt="Miniatura de catálogo del proyecto Fireman V2">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Bomberos</span>
+                  <h3 class="project-card__title">Fireman V2</h3>
+                  <p class="project-card__note">Ficha independiente de Fireman v1 y del Sistema de Gestión Bomberos.</p>
+                  <button class="card-btn" type="button" data-project-open="fireman-v2" aria-label="Ver ficha de Fireman V2">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="haku-fit" data-title="Haku Fit" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/haku-fit-thumb.webp" width="640" height="360" decoding="async" alt="Miniatura de catálogo del proyecto Haku Fit">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">Haku Fit</h3>
+                  <button class="card-btn" type="button" data-project-open="haku-fit" aria-label="Ver ficha de Haku Fit">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="nova-network" data-title="Nova Network" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/nova-network-thumb.webp" width="640" height="344" decoding="async" alt="Miniatura de catálogo del proyecto Nova Network">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">Nova Network</h3>
+                  <button class="card-btn" type="button" data-project-open="nova-network" aria-label="Ver ficha de Nova Network">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="pacat" data-title="PACAT" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/pacat-thumb.webp" width="640" height="314" decoding="async" alt="Miniatura de catálogo del proyecto PACAT">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">PACAT</h3>
+                  <button class="card-btn" type="button" data-project-open="pacat" aria-label="Ver ficha de PACAT">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="petgis" data-title="PETGIS" data-groups="geoespacial">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/petgis-thumb.webp" width="640" height="314" decoding="async" alt="Miniatura de catálogo del proyecto PETGIS">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Geoespacial</span>
+                  <h3 class="project-card__title">PETGIS</h3>
+                  <p class="project-card__note">Nombre asociado a sistemas de información geográfica.</p>
+                  <button class="card-btn" type="button" data-project-open="petgis" aria-label="Ver ficha de PETGIS">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="pillaro-ciudad-leyenda" data-title="Píllaro Ciudad Leyenda" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/pillaro-ciudad-leyenda-thumb.webp" width="640" height="363" decoding="async" alt="Miniatura de catálogo del proyecto Píllaro Ciudad Leyenda">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">Píllaro Ciudad Leyenda</h3>
+                  <button class="card-btn" type="button" data-project-open="pillaro-ciudad-leyenda" aria-label="Ver ficha de Píllaro Ciudad Leyenda">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="proyecto-dide-turismo-tungurahua" data-title="Proyecto DIDE de Turismo para Tungurahua" data-groups="turismo">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/proyecto-dide-turismo-tungurahua-thumb.webp" width="640" height="340" decoding="async" alt="Miniatura de catálogo del Proyecto DIDE de Turismo para Tungurahua">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Turismo</span>
+                  <h3 class="project-card__title">Proyecto DIDE de Turismo para Tungurahua</h3>
+                  <p class="project-card__note">Iniciativa de turismo para la provincia de Tungurahua.</p>
+                  <button class="card-btn" type="button" data-project-open="proyecto-dide-turismo-tungurahua" aria-label="Ver ficha de Proyecto DIDE de Turismo para Tungurahua">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="rankt" data-title="RankTT" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/rankt-thumb.webp" width="640" height="360" decoding="async" alt="Miniatura de catálogo del proyecto RankTT">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">RankTT</h3>
+                  <button class="card-btn" type="button" data-project-open="rankt" aria-label="Ver ficha de RankTT">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="red-hidrometeorologica" data-title="Red Hidrometeorológica de Tungurahua" data-groups="geoespacial">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/red-hidrometeorologica-thumb.webp" width="640" height="338" decoding="async" alt="Miniatura de catálogo de la Red Hidrometeorológica de Tungurahua">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Geoespacial</span>
+                  <h3 class="project-card__title">Red Hidrometeorológica de Tungurahua</h3>
+                  <p class="project-card__note">Monitoreo hidrometeorológico provincial.</p>
+                  <button class="card-btn" type="button" data-project-open="red-hidrometeorologica" aria-label="Ver ficha de Red Hidrometeorológica de Tungurahua">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="rionet" data-title="RIONET" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/rionet-thumb.webp" width="640" height="315" decoding="async" alt="Miniatura de catálogo del proyecto RIONET">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">RIONET</h3>
+                  <button class="card-btn" type="button" data-project-open="rionet" aria-label="Ver ficha de RIONET">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="rusaccents" data-title="RUSACCENTS" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/rusaccents-thumb.webp" width="640" height="312" decoding="async" alt="Miniatura de catálogo del proyecto RUSACCENTS">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">RUSACCENTS</h3>
+                  <button class="card-btn" type="button" data-project-open="rusaccents" aria-label="Ver ficha de RUSACCENTS">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="sistema-gestion-bomberos" data-title="Sistema de Gestión Bomberos" data-groups="bomberos">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/sistema-gestion-bomberos-thumb.webp" width="640" height="294" decoding="async" alt="Miniatura de catálogo del Sistema de Gestión Bomberos">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Bomberos</span>
+                  <h3 class="project-card__title">Sistema de Gestión Bomberos</h3>
+                  <p class="project-card__note">Gestión para bomberos; ficha independiente de Fireman.</p>
+                  <button class="card-btn" type="button" data-project-open="sistema-gestion-bomberos" aria-label="Ver ficha de Sistema de Gestión Bomberos">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="sistema-web-turistico-morona-santiago" data-title="Sistema Web Turístico Morona Santiago" data-groups="turismo">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/sistema-web-turistico-morona-santiago-thumb.webp" width="640" height="321" decoding="async" alt="Miniatura de catálogo del Sistema Web Turístico Morona Santiago">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag tag--context">Turismo</span>
+                  <h3 class="project-card__title">Sistema Web Turístico Morona Santiago</h3>
+                  <p class="project-card__note">Plataforma turística provincial.</p>
+                  <button class="card-btn" type="button" data-project-open="sistema-web-turistico-morona-santiago" aria-label="Ver ficha de Sistema Web Turístico Morona Santiago">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="somec" data-title="SOMEC" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/somec-thumb.webp" width="640" height="352" decoding="async" alt="Miniatura de catálogo del proyecto SOMEC">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">SOMEC</h3>
+                  <button class="card-btn" type="button" data-project-open="somec" aria-label="Ver ficha de SOMEC">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+
+            <li class="project-card" data-project-card data-id="wekain" data-title="WEKAIN" data-groups="general">
+              <article>
+                <figure class="project-card__media">
+                  <img src="./src/assets/img/projects/wekain-thumb.webp" width="640" height="400" decoding="async" alt="Miniatura de catálogo del proyecto WEKAIN">
+                </figure>
+                <div class="project-card__body">
+                  <span class="tag">Proyecto de catálogo</span>
+                  <h3 class="project-card__title">WEKAIN</h3>
+                  <button class="card-btn" type="button" data-project-open="wekain" aria-label="Ver ficha de WEKAIN">
+                    Ver ficha
+                    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+              </article>
+            </li>
+          </ul>
+
+          <div class="empty-state" data-empty-state hidden>
+            <p class="empty-state__title">Sin coincidencias en el catálogo.</p>
+            <p>Prueba con otro nombre o limpia los filtros para volver a los 21 proyectos publicados.</p>
+            <button class="btn btn--ghost btn--small" type="button" data-empty-reset>Ver todos los proyectos</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 · CONTACTO -->
+      <section class="section section--contact" id="contacto" aria-labelledby="contacto-title">
+        <div class="contact-contours" aria-hidden="true">
+          <svg viewBox="0 0 800 600" preserveAspectRatio="none" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M-60 420c140-100 240 20 380-70s220-120 460-60"/>
+              <path d="M-60 470c140-100 240 20 380-70s220-120 460-60"/>
+              <path d="M-60 520c140-100 240 20 380-70s220-120 460-60"/>
+              <path d="M-60 570c140-100 240 20 380-70s220-120 460-60"/>
+            </g>
+          </svg>
+        </div>
+        <div class="container section__grid">
+          <div class="section__aside">
+            <p class="section__label section__label--light"><span>05</span> Contacto</p>
+            <h2 id="contacto-title" class="section__title section__title--light">Hablemos de sistemas, territorio o nuevos proyectos.</h2>
+          </div>
+          <div class="section__body contact-body">
+            <p class="contact-lead">
+              Para consultas profesionales, propuestas de desarrollo a medida o colaboraciones, escríbeme al correo
+              publicado en mi CV.
+            </p>
+            <p class="contact-email">
+              <a href="mailto:sistemas@santana.ec">sistemas@santana.ec</a>
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn--light" href="mailto:sistemas@santana.ec?subject=Contacto%20desde%20el%20portafolio">
+                Escribir correo
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3.5 5.5h13v9h-13zM4 6l6 4.6L16 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+              </a>
+              <button class="btn btn--outline-light" type="button" data-copy-email data-email="sistemas@santana.ec">
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7.5 7.5h8v8h-8zM4.5 12.5v-8h8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                Copiar correo
+              </button>
+              <span class="copy-status" role="status" aria-live="polite" data-copy-status></span>
+            </div>
+            <dl class="contact-meta">
+              <div>
+                <dt>Ubicación</dt>
+                <dd>Ambato, Ecuador</dd>
+              </div>
+              <div>
+                <dt>Documento</dt>
+                <dd><a href="./cv.html">CV imprimible</a> · <a href="./assets/cv-jaime-santana.pdf" download>PDF</a></dd>
+              </div>
+              <div>
+                <dt>Canal</dt>
+                <dd>Correo electrónico directo. Sin formularios que simulen envíos.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="brand__mark" aria-hidden="true">JS</span>
+          <div>
+            <p><strong>Jaime Santana</strong></p>
+            <p>Desarrollo full stack · Información geoespacial · Turismo</p>
+          </div>
+        </div>
+        <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+          <a href="#perfil">Perfil</a>
+          <a href="#trayectoria">Trayectoria</a>
+          <a href="#capacidades">Capacidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+          <a href="./cv.html">CV imprimible</a>
+        </nav>
+        <p class="site-footer__note">
+          Contenido elaborado a partir de la base común del CV profesional (corte diciembre de 2026). Ambato, Ecuador.
+        </p>
+      </div>
+    </footer>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title" data-project-dialog>
+      <div class="project-dialog__panel">
+        <button class="dialog-close" type="button" data-dialog-close aria-label="Cerrar ficha del proyecto">
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+        <figure class="project-dialog__media">
+          <img alt="" width="1280" height="720" data-dialog-image>
+        </figure>
+        <div class="project-dialog__content">
+          <span class="tag tag--context" data-dialog-tag>Proyecto</span>
+          <h2 id="dialog-title" data-dialog-title>Proyecto</h2>
+          <p class="project-dialog__desc" data-dialog-desc></p>
+          <p class="project-dialog__scope" data-dialog-scope></p>
+          <div class="project-dialog__nav">
+            <button class="btn btn--ghost btn--small" type="button" data-dialog-prev>← Anterior</button>
+            <span class="project-dialog__position" data-dialog-position></span>
+            <button class="btn btn--ghost btn--small" type="button" data-dialog-next>Siguiente →</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <noscript>
+      <p class="noscript-note">El contenido del CV y del catálogo está disponible sin JavaScript. El buscador, los filtros y las fichas ampliadas requieren JavaScript para funcionar.</p>
+    </noscript>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
