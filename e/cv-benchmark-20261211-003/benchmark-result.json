@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "run_id": "cv-benchmark-20261211-003",
+  "provider": "nvidia",
+  "model": "glm-5.3-flash",
+  "agent_tool": "opencode",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "partial",
+  "stack": [
+    "HTML5 estático",
+    "CSS3 propio (custom properties, @media print)",
+    "JavaScript vanilla (IIFE, sin dependencias)",
+    "WebP optimizado",
+    "WOFF2 self-hosted (Fraunces, Inter, JetBrains Mono)",
+    "Node.js 22 (tests/checks.mjs, sin paquetes)",
+    "Playwright-core 1.55.0 + Chromium (solo QA)"
+  ],
+  "install_command": null,
+  "dev_command": "python3 -m http.server 4173 --directory .",
+  "build_command": null,
+  "test_command": "node tests/checks.mjs",
+  "artifact_path": "index.html",
+  "port": 4173,
+  "base_path_supported": true,
+  "started_at": "2026-12-14T06:12:21Z",
+  "ended_at": "2026-12-22T20:19:43Z",
+  "elapsed_seconds": 742042,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 1,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "Comprobaciones estáticas: SEO, a11y, integridad de datos con la base común, recursos, anclas y manifiesto",
+      "command": "node tests/checks.mjs",
+      "status": "pass",
+      "evidence": "evidence/static-checks.log"
+    },
+    {
+      "name": "QA en navegador real (Chromium/Playwright): consola, red, filtros/búsqueda/diálogo, teclado, impresión, menú móvil, 390/320 px, reduced-motion y subruta /e/<run-id>/",
+      "command": "node tests/browser-qa.mjs",
+      "status": "pass",
+      "evidence": "evidence/qa-browser.log"
+    },
+    {
+      "name": "Capturas de evidencia: escritorio 1440×900, móvil 390×844, página completa, 320 px, diálogo, menú móvil, impresión y subruta",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/desktop-full.png"
+    }
+  ],
+  "evidence": [
+    "evidence/desktop-1440x900.png",
+    "evidence/desktop-full.png",
+    "evidence/mobile-390x844.png",
+    "evidence/mobile-menu.png",
+    "evidence/mobile-portafolio.png",
+    "evidence/desktop-320.png",
+    "evidence/desktop-dialogo.png",
+    "evidence/print-desktop.png",
+    "evidence/baseroute-1440x900.png",
+    "evidence/qa-report.json",
+    "evidence/qa-browser.log",
+    "evidence/static-checks.log"
+  ],
+  "known_issues": [
+    "Experimento NO completado: la ejecución se interrumpió repetidamente por intermitencia del proveedor NVIDIA (reinicios de sesión/entorno entre el 14 y el 22 de diciembre de 2026). Se archiva como partial; ver NOTA_EXPERIMENTO_INCOMPLETO.md.",
+    "README.md, docs/INFORME_EJECUCION.md y este manifiesto se completaron de forma mínima al archivar; no hubo pasada final de pulido ni auditoría Lighthouse/axe-core (métricas de rendimiento N/D).",
+    "No se generó PDF descargable; la vista imprimible se verificó con emulación de medios print del navegador (evidence/print-desktop.png).",
+    "Años, tecnologías, clientes, URLs y resultados por proyecto se omitieron por no estar en la base común v1.0; los 21 proyectos se presentan como catálogo y el proyecto 'Guaytambos' del sitio original se excluyó por no figurar en la base.",
+    "La base común no incluye redes sociales, teléfono ni dirección; se omitieron aunque el sitio original los muestra.",
+    "QA de navegador ejecutado solo en Chromium; no se probó en Safari/Firefox reales."
+  ]
+}

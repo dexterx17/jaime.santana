@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jaime Santana — Ingeniero en sistemas y desarrollo full stack · Ambato, Ecuador</title>
+  <meta name="description" content="CV y portafolio de Jaime Santana: desarrollo web full stack, sistemas de información geográfica y plataformas turísticas desde Ambato, Ecuador. Trayectoria, capacidades y catálogo de proyectos documentados.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Jaime Santana — Ingeniero en sistemas y desarrollo full stack">
+  <meta property="og:description" content="Sistemas web a medida, información geoespacial y plataformas turísticas. Ambato, Ecuador.">
+  <meta property="og:locale" content="es_EC">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/fraunces-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jaime Santana",
+    "jobTitle": "Ingeniero en sistemas computacionales e informáticos · Desarrollador full stack",
+    "email": "mailto:sistemas@santana.ec",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ambato", "addressCountry": "EC" },
+    "knowsAbout": ["Desarrollo web full stack", "Sistemas de información geográfica", "Plataformas turísticas", "Experiencias gamificadas"],
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Técnica de Ambato (FISEI)" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="inicio">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Jaime Santana — inicio">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="currentColor"/>
+          <g fill="none" stroke="#f4f1ea" stroke-width="2.4">
+            <ellipse cx="32" cy="34" rx="20" ry="12.5" opacity=".45"/>
+            <ellipse cx="32" cy="33" rx="13.5" ry="8" opacity=".7"/>
+            <ellipse cx="32" cy="32" rx="7" ry="3.8"/>
+          </g>
+          <path d="M23 43 L32 26 L41 43 Z" fill="#c2662a"/>
+        </svg>
+        <span class="brand-name">Jaime Santana</span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul role="list">
+          <li><a href="#perfil">Perfil</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#capacidades">Capacidades</a></li>
+          <li><a href="#portafolio">Portafolio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="btn-imprimir" class="btn btn-ghost btn-print">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-3M7 13h10v8H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <span>Imprimir CV</span>
+        </button>
+        <button type="button" id="btn-menu" class="btn-menu" aria-expanded="false" aria-controls="menu-movil">
+          <span class="sr-only">Abrir menú</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="ico-menu" d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="menu-movil" class="menu-movil" hidden>
+      <nav aria-label="Navegación móvil">
+        <ul role="list">
+          <li><a href="#perfil">Perfil</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#capacidades">Capacidades</a></li>
+          <li><a href="#portafolio">Portafolio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><button type="button" class="linklike" id="btn-imprimir-movil">Imprimir / guardar PDF</button></li>
+        </ul>
+        <p class="menu-mail mono"><a href="mailto:sistemas@santana.ec">sistemas@santana.ec</a></p>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="hero" aria-labelledby="hero-titulo">
+      <img class="hero-contours" src="assets/img/contours.svg" alt="" aria-hidden="true" width="880" height="660">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow mono">Ambato, Ecuador · 01°14′ S · 78°37′ O</p>
+          <h1 id="hero-titulo">Jaime Santana</h1>
+          <p class="hero-claim">Ingeniero en sistemas computacionales e informáticos. Desarrollo full&nbsp;stack, información geoespacial y plataformas turísticas.</p>
+          <p class="hero-lead">Construyo sistemas web a medida que optimizan procesos: del dato territorial a plataformas turísticas y experiencias gamificadas, con foco en software de calidad y aprendizaje continuo.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#portafolio">Ver proyectos</a>
+            <a class="btn btn-ghost" href="#contacto">Contacto</a>
+          </div>
+          <ul class="hero-tags" role="list">
+            <li>Desarrollo web</li>
+            <li>SIG web</li>
+            <li>Turismo</li>
+            <li>Gamificación</li>
+          </ul>
+        </div>
+        <figure class="hero-portrait">
+          <div class="portrait-frame">
+            <img src="assets/img/jaime.webp" alt="Retrato de Jaime Santana" width="640" height="640">
+          </div>
+          <figcaption class="mono">Fotografía del CV original · uso autorizado</figcaption>
+        </figure>
+      </div>
+      <div class="shell">
+        <ul class="hero-strip" role="list">
+          <li><span class="mono idx">01</span> Perfil</li>
+          <li><span class="mono idx">02</span> Trayectoria</li>
+          <li><span class="mono idx">03</span> Capacidades</li>
+          <li><span class="mono idx">04</span> Portafolio</li>
+          <li><span class="mono idx">05</span> Contacto</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section perfil" id="perfil" aria-labelledby="perfil-titulo">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-num mono">01</p>
+          <h2 id="perfil-titulo">Perfil</h2>
+        </header>
+        <div class="perfil-grid">
+          <div class="perfil-texto">
+            <p>Soy ingeniero en sistemas computacionales e informáticos, graduado en la FISEI de la Universidad Técnica de Ambato. Empecé del lado del turismo —bachillerato técnico y estudios de ecoturismo en la Amazonía— y terminé del lado del software: esa mezcla define mi trabajo, tecnología al servicio del territorio.</p>
+            <p>Trabajo en desarrollo full&nbsp;stack y sistemas web a medida: plataformas turísticas, sistemas de información geográfica en la web y experiencias gamificadas. He colaborado en proyectos para Tungurahua, Pastaza y Morona Santiago, y desarrollé el GeoPortal provincial de recursos naturales de Tungurahua.</p>
+            <p>Mi enfoque es simple de enunciar y exigente de sostener: optimizar procesos, construir software de calidad y mantener viva la curva de aprendizaje con herramientas útiles.</p>
+          </div>
+          <aside class="perfil-especialidades" aria-label="Especialidades">
+            <h3 class="mono aside-title">Especialidades</h3>
+            <ul role="list" class="especialidades">
+              <li>Soluciones web personalizadas para procesos organizacionales</li>
+              <li>Sistemas de información geográfica en la web y gestión de información espacial</li>
+              <li>Soluciones orientadas a turismo e inventarios turísticos</li>
+              <li>Diseño de experiencias gamificadas</li>
+              <li>Páginas y presencia digital · aplicaciones móviles híbridas</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trayectoria" id="trayectoria" aria-labelledby="trayectoria-titulo">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-num mono">02</p>
+          <h2 id="trayectoria-titulo">Trayectoria</h2>
+          <p class="section-intro">Experiencia y formación tal como están documentadas. La base documental registra actividad publicada hasta 2019; no se asumen fechas posteriores.</p>
+        </header>
+        <div class="tray-grid">
+          <div class="tray-col">
+            <h3 class="tray-subtitle mono">Experiencia</h3>
+            <ol role="list" class="timeline">
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">2018 – 2019</p>
+                  <h4>Ayudante de investigación</h4>
+                  <p class="xp-org">ESPE – CEDIA <span class="sep">·</span> Ecuador</p>
+                  <ul role="list">
+                    <li>Canal de comunicación sobre WebSockets para teleoperación.</li>
+                    <li>Sistema web para recolección, procesamiento y visualización de información turística de la Zona&nbsp;3 de Ecuador.</li>
+                    <li>Coordinación de integrantes del equipo de desarrollo y asesoría en los aspectos del proyecto.</li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">2013 – 2017</p>
+                  <h4>Desarrollador GeoPortal</h4>
+                  <p class="xp-org">Honorable Gobierno Provincial de Tungurahua <span class="sep">·</span> Ecuador</p>
+                  <ul role="list">
+                    <li>Portal provincial de recursos naturales.</li>
+                    <li>Configuración y despliegue de servicios cartográficos WMS y WFS.</li>
+                    <li>Sistema asociado al monitoreo hidrometeorológico de la provincia.</li>
+                  </ul>
+                </article>
+              </li>
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">2009</p>
+                  <h4>Técnico de sistemas</h4>
+                  <p class="xp-org">Cámara de Turismo de Pastaza <span class="sep">·</span> Ecuador</p>
+                  <ul role="list">
+                    <li>Soporte técnico y mantenimiento del sitio web.</li>
+                    <li>Difusión de información turística.</li>
+                  </ul>
+                </article>
+              </li>
+            </ol>
+          </div>
+          <div class="tray-col">
+            <h3 class="tray-subtitle mono">Formación</h3>
+            <ol role="list" class="timeline">
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">2009 – 2017</p>
+                  <h4>Ingeniería en Sistemas Computacionales e Informáticos</h4>
+                  <p class="xp-org">FISEI, Universidad Técnica de Ambato <span class="sep">·</span> Ecuador</p>
+                </article>
+              </li>
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">2002 – 2007</p>
+                  <h4>Bachillerato técnico en turismo, especialización comercial turística</h4>
+                  <p class="xp-org">Colegio Técnico Provincia de Pastaza <span class="sep">·</span> Ecuador</p>
+                </article>
+              </li>
+              <li>
+                <article class="xp">
+                  <p class="xp-periodo mono">Fechas no documentadas</p>
+                  <h4>Estudios de ecoturismo <span class="sin-titulo">sin título concluido</span></h4>
+                  <p class="xp-org">Universidad Ecológica Amazónica <span class="sep">·</span> Puyo</p>
+                  <p class="xp-nota">Dos años de estudios previos a la culminación de la ingeniería; no constituyen un título.</p>
+                </article>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section capacidades" id="capacidades" aria-labelledby="capacidades-titulo">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-num mono">03</p>
+          <h2 id="capacidades-titulo">Capacidades</h2>
+          <p class="section-intro">Tecnologías documentadas, agrupadas por capacidad. Sin niveles ni porcentajes: lo relevante es el conjunto de herramientas con las que he trabajado.</p>
+        </header>
+        <div class="layers">
+          <section class="layer" aria-labelledby="cap-web">
+            <h3 class="layer-title mono" id="cap-web">Desarrollo web</h3>
+            <ul role="list" class="chip-list">
+              <li>PHP</li><li>Laravel</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Vue</li><li>jQuery</li><li>D3</li><li>Node.js</li><li>Python</li><li>WordPress / CMS</li>
+            </ul>
+          </section>
+          <section class="layer" aria-labelledby="cap-datos">
+            <h3 class="layer-title mono" id="cap-datos">Datos</h3>
+            <ul role="list" class="chip-list">
+              <li>PostgreSQL</li><li>MySQL</li><li>SQL Server</li><li>MongoDB</li>
+            </ul>
+          </section>
+          <section class="layer" aria-labelledby="cap-geo">
+            <h3 class="layer-title mono" id="cap-geo">Geoespacial</h3>
+            <ul role="list" class="chip-list">
+              <li>WMS</li><li>WFS</li><li>MapServer</li><li>QGIS</li><li>Mapbender</li><li>Leaflet</li><li>CesiumJS</li><li>Google Maps</li>
+            </ul>
+          </section>
+          <section class="layer" aria-labelledby="cap-otras">
+            <h3 class="layer-title mono" id="cap-otras">Otras tecnologías</h3>
+            <ul role="list" class="chip-list">
+              <li>Java</li><li>.NET / C#</li><li>Dart</li>
+            </ul>
+          </section>
+          <section class="layer" aria-labelledby="cap-colab">
+            <h3 class="layer-title mono" id="cap-colab">Colaboración</h3>
+            <ul role="list" class="chip-list">
+              <li>Git</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portafolio" id="portafolio" aria-labelledby="portafolio-titulo">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-num mono">04</p>
+          <h2 id="portafolio-titulo">Portafolio</h2>
+          <p class="section-intro">Catálogo de proyectos publicados en el sitio original. Cuando la trayectoria o el nombre señalan el dominio, se indica; el resto se presenta como catálogo, sin inventar años, tecnologías ni resultados. Los proyectos con contexto documentado van primero.</p>
+        </header>
+        <div class="filtros" role="group" aria-label="Filtros del portafolio">
+          <div class="busqueda">
+            <label class="sr-only" for="buscar-proyecto">Buscar proyecto por nombre</label>
+            <input type="search" id="buscar-proyecto" placeholder="Buscar proyecto…" autocomplete="off">
+          </div>
+          <div class="chips-filtro">
+            <button type="button" class="chip is-activa" data-filtro="todos" aria-pressed="true">Todos</button>
+            <button type="button" class="chip" data-filtro="documentado" aria-pressed="false">Con contexto documentado</button>
+            <button type="button" class="chip" data-filtro="sig" aria-pressed="false">SIG y monitoreo</button>
+            <button type="button" class="chip" data-filtro="turismo" aria-pressed="false">Turismo y territorio</button>
+            <button type="button" class="chip" data-filtro="emergencias" aria-pressed="false">Emergencias</button>
+            <button type="button" class="chip" data-filtro="medios" aria-pressed="false">Medios</button>
+            <button type="button" class="chip" data-filtro="catalogo" aria-pressed="false">Resto del catálogo</button>
+          </div>
+          <p class="conteo mono" id="conteo-proyectos" aria-live="polite"></p>
+        </div>
+<ul role="list" class="proyectos">
+  <li class="proj" data-tag="sig" data-documentado="true">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Red Hidrometeorológica de Tungurahua"
+      data-tagtext="SIG y monitoreo"
+      data-contexto="Se vincula por tema con el sistema de monitoreo hidrometeorológico descrito en la trayectoria (Gobierno Provincial de Tungurahua, 2013–2017).">
+      <span class="proj-media"><img src="assets/img/projects/red-hidrometeorologica.webp" alt="Miniatura del proyecto Red Hidrometeorológica de Tungurahua, publicada en el CV original" width="900" height="475" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">SIG y monitoreo</span>
+        <span class="proj-name">Red Hidrometeorológica de Tungurahua</span>
+        <span class="proj-nota">Contexto documentado en el CV</span>
+      <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="turismo" data-documentado="true">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Sistema Web Turístico Morona Santiago"
+      data-tagtext="Turismo y territorio"
+      data-contexto="Se vincula con la colaboración documentada en plataformas turísticas de Morona Santiago.">
+      <span class="proj-media"><img src="assets/img/projects/morona-web.webp" alt="Miniatura del proyecto Sistema Web Turístico Morona Santiago, publicada en el CV original" width="900" height="451" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Turismo y territorio</span>
+        <span class="proj-name">Sistema Web Turístico Morona Santiago</span>
+        <span class="proj-nota">Contexto documentado en el CV</span>
+      <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="turismo" data-documentado="true">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="App Morona Santiago"
+      data-tagtext="Turismo y territorio"
+      data-contexto="Se vincula con la colaboración documentada en plataformas turísticas de Morona Santiago.">
+      <span class="proj-media"><img src="assets/img/projects/morona-app.webp" alt="Miniatura del proyecto App Morona Santiago, publicada en el CV original" width="715" height="579" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Turismo y territorio</span>
+        <span class="proj-name">App Morona Santiago</span>
+        <span class="proj-nota">Contexto documentado en el CV</span>
+      <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="turismo" data-documentado="true">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Proyecto DIDE de Turismo para Tungurahua"
+      data-tagtext="Turismo y territorio"
+      data-contexto="Se vincula con las plataformas turísticas de Tungurahua mencionadas en el relato general del CV.">
+      <span class="proj-media"><img src="assets/img/projects/dide-tungurahua.webp" alt="Miniatura del proyecto Proyecto DIDE de Turismo para Tungurahua, publicada en el CV original" width="900" height="478" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Turismo y territorio</span>
+        <span class="proj-name">Proyecto DIDE de Turismo para Tungurahua</span>
+        <span class="proj-nota">Contexto documentado en el CV</span>
+      <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="sig">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="PETGIS"
+      data-tagtext="SIG y monitoreo"
+      data-contexto="El nombre señala el dominio de información geográfica; sin más detalle documentado.">
+      <span class="proj-media"><img src="assets/img/projects/petgis.webp" alt="Miniatura del proyecto PETGIS, publicada en el CV original" width="900" height="442" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">SIG y monitoreo</span>
+        <span class="proj-name">PETGIS</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="emergencias">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Fireman V2"
+      data-tagtext="Gestión de emergencias"
+      data-contexto="El nombre señala el ámbito de bomberos; sin más detalle documentado. No se fusiona con Fireman v1 ni con el Sistema de Gestión Bomberos.">
+      <span class="proj-media"><img src="assets/img/projects/fireman-v2.webp" alt="Miniatura del proyecto Fireman V2, publicada en el CV original" width="900" height="508" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Gestión de emergencias</span>
+        <span class="proj-name">Fireman V2</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="emergencias">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Fireman v1"
+      data-tagtext="Gestión de emergencias"
+      data-contexto="El nombre señala el ámbito de bomberos; sin más detalle documentado. No se fusiona con Fireman V2 ni con el Sistema de Gestión Bomberos.">
+      <span class="proj-media"><img src="assets/img/projects/fireman-v1.webp" alt="Miniatura del proyecto Fireman v1, publicada en el CV original" width="900" height="479" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Gestión de emergencias</span>
+        <span class="proj-name">Fireman v1</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="emergencias">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Sistema de Gestión Bomberos"
+      data-tagtext="Gestión de emergencias"
+      data-contexto="El nombre señala el ámbito de gestión para bomberos; sin más detalle documentado.">
+      <span class="proj-media"><img src="assets/img/projects/gestion-bomberos.webp" alt="Miniatura del proyecto Sistema de Gestión Bomberos, publicada en el CV original" width="900" height="414" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Gestión de emergencias</span>
+        <span class="proj-name">Sistema de Gestión Bomberos</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="medios">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="El Informativo"
+      data-tagtext="Medios y contenido"
+      data-contexto="El nombre señala el ámbito de medios y contenido; sin más detalle documentado.">
+      <span class="proj-media"><img src="assets/img/projects/el-informativo.webp" alt="Miniatura del proyecto El Informativo, publicada en el CV original" width="900" height="433" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Medios y contenido</span>
+        <span class="proj-name">El Informativo</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="RankTT"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/ranktt.webp" alt="Miniatura del proyecto RankTT, publicada en el CV original" width="900" height="506" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">RankTT</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="EXBI"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/exbi.webp" alt="Miniatura del proyecto EXBI, publicada en el CV original" width="900" height="480" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">EXBI</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Haku Fit"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/haku-fit.webp" alt="Miniatura del proyecto Haku Fit, publicada en el CV original" width="900" height="506" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">Haku Fit</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Nova Network"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/nova-network.webp" alt="Miniatura del proyecto Nova Network, publicada en el CV original" width="900" height="483" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">Nova Network</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="PACAT"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/pacat.webp" alt="Miniatura del proyecto PACAT, publicada en el CV original" width="900" height="441" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">PACAT</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="RUSACCENTS"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/rusaccents.webp" alt="Miniatura del proyecto RUSACCENTS, publicada en el CV original" width="900" height="439" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">RUSACCENTS</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="SOMEC"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/somec.webp" alt="Miniatura del proyecto SOMEC, publicada en el CV original" width="900" height="495" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">SOMEC</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="Píllaro Ciudad Leyenda"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/pillaro.webp" alt="Miniatura del proyecto Píllaro Ciudad Leyenda, publicada en el CV original" width="900" height="510" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">Píllaro Ciudad Leyenda</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="RIONET"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/rionet.webp" alt="Miniatura del proyecto RIONET, publicada en el CV original" width="900" height="443" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">RIONET</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="EPMC"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/epmc.webp" alt="Miniatura del proyecto EPMC, publicada en el CV original" width="900" height="478" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">EPMC</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="BEAVR"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/beavr.webp" alt="Miniatura del proyecto BEAVR, publicada en el CV original" width="750" height="481" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">BEAVR</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+
+  <li class="proj" data-tag="catalogo">
+    <button type="button" class="proj-card" aria-haspopup="dialog"
+      data-name="WEKAIN"
+      data-tagtext="Catálogo">
+      <span class="proj-media"><img src="assets/img/projects/wekain.webp" alt="Miniatura del proyecto WEKAIN, publicada en el CV original" width="900" height="562" loading="lazy"></span>
+      <span class="proj-body">
+        <span class="proj-tag mono">Catálogo</span>
+        <span class="proj-name">WEKAIN</span>
+        <span class="proj-cta mono" aria-hidden="true">Ver detalle →</span>
+      </span>
+    </button>
+  </li>
+</ul>
+        <p class="sin-resultados" id="sin-resultados" hidden>No hay proyectos que coincidan con la búsqueda o el filtro activo.</p>
+      </div>
+    </section>
+    <section class="section contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="shell">
+        <header class="section-head">
+          <p class="section-num mono">05</p>
+          <h2 id="contacto-titulo">Contacto</h2>
+          <p class="section-intro">Cuéntame tu proyecto o tu idea: sistemas a medida, información geoespacial, plataformas turísticas o presencia digital.</p>
+        </header>
+        <div class="contacto-grid">
+          <div class="contacto-card">
+            <h3 class="mono aside-title">Correo profesional</h3>
+            <a class="contacto-mail" href="mailto:sistemas@santana.ec">sistemas@santana.ec</a>
+            <div class="contacto-acciones">
+              <a class="btn btn-primary" href="mailto:sistemas@santana.ec?subject=Consulta%20desde%20el%20CV">Escribir correo</a>
+              <button type="button" class="btn btn-ghost" id="btn-copiar" data-email="sistemas@santana.ec">Copiar dirección</button>
+              <span class="copiado mono" id="copiado-aviso" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="contacto-card">
+            <h3 class="mono aside-title">Ubicación</h3>
+            <p class="contacto-ubicacion">Ambato, Ecuador</p>
+            <p class="contacto-nota">Esta página no incluye formulario ni rastreo: el botón de correo abre tu cliente de correo habitual y nada se envía desde aquí.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="dialogo-proyecto" class="dialogo" aria-labelledby="dialogo-titulo">
+      <button type="button" class="dialogo-cerrar" id="btn-dialogo-cerrar" aria-label="Cerrar detalle del proyecto">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <img id="dialogo-img" alt="" width="900" height="480">
+      <p class="proj-tag mono" id="dialogo-tag"></p>
+      <h3 id="dialogo-titulo"></h3>
+      <p id="dialogo-contexto"></p>
+      <p class="dialogo-procedencia mono">Miniatura publicada en el CV original (jaime.santana.ec) · año, tecnologías y resultados no documentados en la base común.</p>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="footer-brand">Jaime Santana</p>
+        <p class="mono footer-meta">Ambato, Ecuador · <a href="mailto:sistemas@santana.ec">sistemas@santana.ec</a></p>
+      </div>
+      <div>
+        <p class="footer-meta">Versión experimental de rediseño del CV — no indexada.</p>
+        <p class="footer-meta mono">Insumo factual: base común v1.0 · corte 10/12/2026 · sin datos de terceros.</p>
+      </div>
+      <div>
+        <p class="footer-meta">Hecho a mano con HTML, CSS y JS: sin dependencias ni rastreadores.</p>
+        <p class="footer-meta mono">© <span id="anio">2026</span> Jaime Santana</p>
+      </div>
+    </div>
+  </footer>
+
+
+
+  </main>
+</body>
+</html>

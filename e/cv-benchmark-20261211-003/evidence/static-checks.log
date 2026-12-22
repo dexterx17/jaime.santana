@@ -1,0 +1,51 @@
+— SEO y estructura —
+  ✓ html lang="es"
+  ✓ meta robots noindex,nofollow
+  ✓ title con nombre y ubicación
+  ✓ meta description
+  ✓ un solo h1
+  ✓ h2 por sección (5)
+  ✓ JSON-LD válido
+  ✓ landmarks: header/main/footer
+  ✓ skip-link
+— Accesibilidad estática —
+  ✓ todas las imágenes con alt (24)
+  ✓ botones de filtro con aria-pressed
+  ✓ contenedor de conteo aria-live
+  ✓ diálogo con aria-labelledby
+  ✓ menú móvil aria-expanded/controls
+  ✓ CSS: foco visible
+  ✓ CSS: prefers-reduced-motion
+  ✓ CSS: impresión @media print
+— Integridad de datos (base común v1.0) —
+  ✓ 21 proyectos del catálogo presentes
+  ✓ sin “Guaytambos” (no está en la base)
+  ✓ sin teléfono +593 983706086
+  ✓ sin teléfono alternativo
+  ✓ sin fecha de nacimiento
+  ✓ sin edad
+  ✓ sin dirección exacta
+  ✓ sin contadores sin soporte
+  ✓ sin Happy Clients
+  ✓ sin porcentaje de habilidad (100%)
+  ✓ sin handle de GitHub
+  ✓ sin marca “Freelance: Available”
+  ✓ sin testimonios
+  ✓ correo correcto y único canal
+  ✓ nota de trayectoria hasta 2019
+  ✓ ecoturismo marcado sin título
+— Recursos internos —
+  ✓ 29 recursos locales existen
+  ✓ anclas internas resuelven (7)
+  ✓ sin recursos externos http(s) en HTML
+  ✓ JS referenciado existe
+  ✓ JS: sin errores de sintaxis básicos (llaves balanceadas)
+  ✓ img del diálogo presente
+— Entregables —
+  ✓ README.md
+  ✓ docs/INFORME_EJECUCION.md
+  ✓ benchmark-result.json con claves requeridas
+  ✓ status válido
+  ✓ requirements con valores válidos
+
+Resultado: 44 comprobaciones OK, 0 fallos

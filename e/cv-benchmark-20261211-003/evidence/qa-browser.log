@@ -1,0 +1,21 @@
+  ✓ título correcto
+  ✓ sin errores de consola
+  ✓ sin recursos rotos
+  ✓ conteo inicial 21 de 21
+  ✓ filtro SIG → 2 de 21
+  ✓ búsqueda “morona” → 2 de 21
+  ✓ búsqueda vacía → estado vacío visible
+  ✓ diálogo abre con título — Red Hidrometeorológica de Tungurahua
+  ✓ Escape cierra diálogo
+  ✓ navegación por Tab funciona — Turismo y territorio
+        Proyecto DIDE de Turismo para T
+  ✓ impresión: miniaturas ocultas (vista CV)
+  ✓ menú móvil abre (aria-expanded)
+  ✓ menú móvil cierra tras navegar
+  ✓ ancla no queda tapada por el header fijo — top=185
+  ✓ sin desborde horizontal a 390px — 0
+  ✓ sin desborde horizontal a 320px — 0
+  ✓ movimiento reducido: contenido visible sin animación — opacity=1
+  ✓ funciona bajo subruta /e/cv-benchmark-20261211-003/
+
+QA: 18/18 checks OK · consola: 0 errores · red: 0

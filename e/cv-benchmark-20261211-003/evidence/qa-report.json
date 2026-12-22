@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-22T20:19:11.300Z",
+  "base": "http://localhost:4173/",
+  "consola": [],
+  "red": [],
+  "checks": [
+    {
+      "n": "título correcto",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "sin errores de consola",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "n": "sin recursos rotos",
+      "ok": true,
+      "detalle": ""
+    },
+    {
+      "n": "conteo inicial 21 de 21",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "filtro SIG → 2 de 21",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "búsqueda “morona” → 2 de 21",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "búsqueda vacía → estado vacío visible",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "diálogo abre con título",
+      "ok": true,
+      "detalle": "Red Hidrometeorológica de Tungurahua"
+    },
+    {
+      "n": "Escape cierra diálogo",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "navegación por Tab funciona",
+      "ok": true,
+      "detalle": "Turismo y territorio\n        Proyecto DIDE de Turismo para T"
+    },
+    {
+      "n": "impresión: miniaturas ocultas (vista CV)",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "menú móvil abre (aria-expanded)",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "menú móvil cierra tras navegar",
+      "ok": true,
+      "detalle": null
+    },
+    {
+      "n": "ancla no queda tapada por el header fijo",
+      "ok": true,
+      "detalle": "top=185"
+    },
+    {
+      "n": "sin desborde horizontal a 390px",
+      "ok": true,
+      "detalle": "0"
+    },
+    {
+      "n": "sin desborde horizontal a 320px",
+      "ok": true,
+      "detalle": "0"
+    },
+    {
+      "n": "movimiento reducido: contenido visible sin animación",
+      "ok": true,
+      "detalle": "opacity=1"
+    },
+    {
+      "n": "funciona bajo subruta /e/cv-benchmark-20261211-003/",
+      "ok": true,
+      "detalle": null
+    }
+  ],
+  "resumen": {
+    "total": 18,
+    "ok": 18,
+    "fallos": 0
+  }
+}
