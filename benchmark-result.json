@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "run_id": null,
+  "provider": null,
+  "model": "muse-ember-1.1",
+  "agent_tool": "Muse Code",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript (vainilla)",
+    "Python http.server (solo desarrollo)"
+  ],
+  "install_command": null,
+  "dev_command": "python3 -m http.server 8137 --bind 127.0.0.1",
+  "build_command": null,
+  "test_command": "node evidence/qa_cv.js (con Chrome headless en puerto 9222)",
+  "artifact_path": "index.html",
+  "port": 8137,
+  "base_path_supported": true,
+  "started_at": "2026-12-22T16:22:00-05:00",
+  "ended_at": "2026-12-22T16:29:46-05:00",
+  "elapsed_seconds": 466,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 0,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "qa-cdp-20-controles",
+      "command": "node evidence/qa_cv.js",
+      "status": "pass",
+      "evidence": "evidence/qa-run.log"
+    },
+    {
+      "name": "qa-cdp-detalle",
+      "command": "node evidence/qa_cv.js",
+      "status": "pass",
+      "evidence": "evidence/qa-results.json"
+    },
+    {
+      "name": "capturas-1440-390",
+      "command": "node evidence/qa_cv.js",
+      "status": "pass",
+      "evidence": "evidence/desktop-1440x900.png"
+    },
+    {
+      "name": "captura-full",
+      "command": "node evidence/qa_cv.js",
+      "status": "pass",
+      "evidence": "evidence/desktop-full.png"
+    },
+    {
+      "name": "impresion-pdf",
+      "command": "Page.printToPDF (CDP)",
+      "status": "pass",
+      "evidence": "evidence/cv-print.pdf"
+    },
+    {
+      "name": "enlaces-externos-head",
+      "command": "curl -L HEAD (12 URLs)",
+      "status": "pass",
+      "evidence": "docs/INFORME_EJECUCION.md"
+    }
+  ],
+  "evidence": [
+    "evidence/desktop-1440x900.png",
+    "evidence/mobile-390x844.png",
+    "evidence/desktop-full.png",
+    "evidence/desktop-1440x900-portafolio.png",
+    "evidence/dialog-project.png",
+    "evidence/cv-print.pdf",
+    "evidence/qa-results.json",
+    "evidence/qa-run.log"
+  ],
+  "known_issues": [
+    "Cinco dominios enlazados en el CV original ya no responden; se retiró su enlace y se documenta en docs/INFORME_EJECUCION.md",
+    "Sin Lighthouse ni lector de pantalla en esta ejecución; validación de teclado por Tab vía CDP",
+    "run_id, tokens y costo en null: los aporta el operador/proveedor"
+  ]
+}

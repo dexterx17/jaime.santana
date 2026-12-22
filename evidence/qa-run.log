@@ -1,0 +1,21 @@
+PASS title Jaime Santana — Ingeniero en Sistemas | Desarrollo web, datos y geoespacial
+PASS 21 project cards rendered 21
+PASS all card images loaded 
+PASS hero photo loaded 
+PASS no horizontal overflow @1440 1425/1440
+PASS search 'fireman' -> 2 2
+PASS search 'pillaro' (sin acento) -> 1 1
+PASS theme Turismo -> 4 4
+PASS theme Turismo + year 2022 -> 0 + empty state 0
+PASS clear filters -> 21 21
+PASS dialog opens Fireman V2
+PASS dialog shows first featured (Fireman V2) 
+PASS dialog closes with Escape 
+PASS copy email feedback Copia manual: sistemas@santana.ec
+PASS keyboard Tab reaches search 
+PASS no horizontal overflow @390 390/390
+PASS no horizontal overflow @320 320/320
+PASS print: no project cards hidden by display 0
+PASS no console errors 
+PASS no failed requests 
+DONE [true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true]

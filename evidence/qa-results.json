@@ -1,0 +1,107 @@
+{
+  "checks": [
+    {
+      "name": "title",
+      "pass": true,
+      "detail": "Jaime Santana — Ingeniero en Sistemas | Desarrollo web, datos y geoespacial"
+    },
+    {
+      "name": "21 project cards rendered",
+      "pass": true,
+      "detail": 21
+    },
+    {
+      "name": "all card images loaded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "hero photo loaded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no horizontal overflow @1440",
+      "pass": true,
+      "detail": "1425/1440"
+    },
+    {
+      "name": "search 'fireman' -> 2",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "search 'pillaro' (sin acento) -> 1",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "name": "theme Turismo -> 4",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "theme Turismo + year 2022 -> 0 + empty state",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "clear filters -> 21",
+      "pass": true,
+      "detail": 21
+    },
+    {
+      "name": "dialog opens",
+      "pass": true,
+      "detail": "Fireman V2"
+    },
+    {
+      "name": "dialog shows first featured (Fireman V2)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "dialog closes with Escape",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "copy email feedback",
+      "pass": true,
+      "detail": "Copia manual: sistemas@santana.ec"
+    },
+    {
+      "name": "keyboard Tab reaches search",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no horizontal overflow @390",
+      "pass": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "no horizontal overflow @320",
+      "pass": true,
+      "detail": "320/320"
+    },
+    {
+      "name": "print: no project cards hidden by display",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "no console errors",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no failed requests",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "pageHeight1440": 7937
+}
