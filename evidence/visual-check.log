@@ -1,0 +1,58 @@
+SHOT desktop-1440x900.png
+SHOT desktop-full.png
+SHOT mobile-390x844.png
+SHOT mobile-320.png
+SHOT print.png
+SHOT print.pdf
+{
+  "desktop": {
+    "title": "Jaime Santana — Ingeniero y desarrollador de software | Ambato, Ecuador",
+    "cards": 21,
+    "scrollW": 1425,
+    "clientW": 1425,
+    "h1": "Jaime Santana",
+    "heroVisible": true
+  },
+  "interactions": {
+    "afterFilterCards": 7,
+    "afterFilterCount": "Mostrando 7 de 21 proyectos",
+    "pressed": "false,true,false,false,false",
+    "afterSearchCards": 2,
+    "afterSearchTitles": "Sistema Web Turístico Morona Santiago | App Morona Santiago",
+    "emptyVisible": true,
+    "emptyCards": 0,
+    "resetCards": 21,
+    "dialogOpen": true,
+    "dialogTitle": "RankTT",
+    "dialogClosed": true,
+    "mailto": "mailto:sistemas@santana.ec",
+    "focusVisibleRule": true
+  },
+  "keyboard": {
+    "focused": true,
+    "tag": "BUTTON"
+  },
+  "mobile390": {
+    "cards": 21,
+    "scrollW": 390,
+    "clientW": 390,
+    "overflow": false,
+    "navToggleVisible": "block"
+  },
+  "mobileNav": {
+    "open": true,
+    "expanded": "true"
+  },
+  "width320": {
+    "scrollW": 320,
+    "clientW": 320,
+    "overflow": false
+  },
+  "print": {
+    "printCvDisplay": "block",
+    "heroDisplay": "none",
+    "printText": "Jaime Santana — Currículum"
+  },
+  "consoleErrors": [],
+  "exceptions": []
+}

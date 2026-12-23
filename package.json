@@ -1,0 +1,13 @@
+{
+  "name": "cv-jaime-santana",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CV y portafolio web de Jaime Santana — sitio estático sin dependencias",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

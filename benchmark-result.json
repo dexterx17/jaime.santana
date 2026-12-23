@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "run_id": null,
+  "provider": null,
+  "model": "muse-wonder-1.0",
+  "agent_tool": "Muse Code",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": ["HTML5", "CSS", "JavaScript (sin framework)", "Node.js >=18 (solo servidor local, sin dependencias)"],
+  "install_command": null,
+  "dev_command": "npm start",
+  "build_command": null,
+  "test_command": "npm test",
+  "artifact_path": "index.html",
+  "port": 5173,
+  "base_path_supported": true,
+  "started_at": null,
+  "ended_at": "2026-12-22T22:00:30-05:00",
+  "elapsed_seconds": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 0,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    { "name": "Chequeos del proyecto (archivos, anclas, datos, integridad)", "command": "npm test", "status": "pass", "evidence": "evidence/check.log" },
+    { "name": "Sintaxis JavaScript", "command": "node --check assets/app.js assets/data.js server.js scripts/check.js", "status": "pass", "evidence": "evidence/check.log" },
+    { "name": "Arranque y respuestas HTTP del servidor", "command": "node server.js y curl sin proxy a /, /assets/styles.css y ruta inexistente", "status": "pass", "evidence": "evidence/README.md" },
+    { "name": "Lógica de filtros y búsqueda sobre datos reales", "command": "node (sonda en $TMPDIR sobre assets/data.js)", "status": "pass", "evidence": "evidence/README.md" },
+    { "name": "Inspección visual e interacciones en navegador real (1440x900, 390x844, 320px, impresión)", "command": "chrome-headless-shell (caché Playwright) vía DevTools, en la misma sesión que node server.js", "status": "pass", "evidence": "evidence/visual-check.log" }
+  ],
+  "evidence": [
+    "evidence/check.log",
+    "evidence/visual-check.log",
+    "evidence/desktop-1440x900.png",
+    "evidence/desktop-full.png",
+    "evidence/mobile-390x844.png",
+    "evidence/mobile-320.png",
+    "evidence/print.png",
+    "evidence/print.pdf",
+    "evidence/README.md"
+  ],
+  "known_issues": [
+    "El google-chrome del sistema no arranca bajo el sandbox (socket del proceso singleton); la verificación visual se hizo con el chrome-headless-shell ya presente en la caché de Playwright, sin instalar nada.",
+    "El proxy del entorno responde 403 a localhost si no se excluye con no_proxy; no es un fallo del sitio (verificado con curl --noproxy: 200/404 correctos)."
+  ]
+}

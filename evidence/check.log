@@ -1,0 +1,35 @@
+(node:4) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+> cv-jaime-santana@1.0.0 test
+> node scripts/check.js
+
+PASS existe index.html
+PASS existe assets/styles.css
+PASS existe assets/app.js
+PASS existe assets/data.js
+PASS existe server.js
+PASS existe README.md
+PASS recurso local assets/styles.css
+PASS recurso local assets/data.js
+PASS recurso local assets/app.js
+PASS ancla #contenido
+PASS ancla #inicio
+PASS ancla #perfil
+PASS ancla #trayectoria
+PASS ancla #competencias
+PASS ancla #portafolio
+PASS ancla #contacto
+PASS ancla #portafolio
+PASS ancla #contacto
+PASS ancla #portafolio
+PASS ancla #trayectoria
+PASS portafolio con 21 proyectos (hay 21)
+PASS nombres de proyecto únicos
+PASS cada proyecto tiene nombre y categoría
+PASS sin afirmaciones sin sustento en el HTML
+PASS meta robots noindex presente
+PASS correo profesional presente
+PASS estilos de impresión presentes
+
+Todos los chequeos pasaron
