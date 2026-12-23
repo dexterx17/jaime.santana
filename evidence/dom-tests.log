@@ -1,0 +1,30 @@
+PASS arranque sin errores
+PASS contadores | {"all":"(21)","turismo":"(4)","geo":"(1)","emergencias":"(3)","catalogo":"(13)"}
+PASS linea inicial 21
+PASS filtro all -> 21 | visibles=21
+PASS filtro turismo -> 4 | visibles=4
+PASS filtro geo -> 1 | visibles=1
+PASS filtro emergencias -> 3 | visibles=3
+PASS filtro catalogo -> 13 | visibles=13
+PASS busqueda morona -> 2 | visibles=2
+PASS busqueda sin tilde halla | visibles=1
+PASS aviso sin resultados
+PASS turismo+morona -> 2
+PASS turismo+fireman -> 0
+PASS dialogo abre
+PASS dialogo titulo hidromet | Red Hidrometeorológica de Tungurahua
+PASS dialogo cita GeoPortal
+PASS dialogo marca no-documentado
+PASS dialogo img autentica | ./assets/img/portfolio/rrnn.jpg
+PASS dialogo fireman separado
+PASS dialogo generico catalogo
+PASS dialogo petgis generico (sin sobreatribucion)
+PASS 21 tarjetas id unico | n=21
+PASS open<->id biyectivo
+PASS mailto compuesto | mailto:sistemas@santana.ec?subject=Propuesta&body=Nombre%3A%20Ana%20Prueba%0A%0AHola%20Jaime
+PASS copiar correo informa | Correo copiado al portapapeles.
+PASS anclas nav existen
+PASS meta noindex | noindex, nofollow
+PASS cero dependencias externas
+---
+TODAS LAS PRUEBAS PASAN

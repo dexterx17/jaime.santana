@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "run_id": null,
+  "provider": "Meta",
+  "model": "Muse Spark",
+  "agent_tool": "Muse Code",
+  "reasoning_mode": null,
+  "input_version": "1.0",
+  "status": "complete",
+  "stack": ["HTML5", "CSS3", "JavaScript (vanilla, sin dependencias)"],
+  "install_command": null,
+  "dev_command": "python3 -m http.server 8471",
+  "build_command": null,
+  "test_command": "cd tests && npm install --no-save jsdom && node qa-dom.js",
+  "artifact_path": "index.html",
+  "port": 8471,
+  "base_path_supported": true,
+  "started_at": null,
+  "ended_at": null,
+  "elapsed_seconds": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cached_tokens": null,
+  "reasoning_tokens": null,
+  "cost_usd": null,
+  "cost_source": null,
+  "human_interventions": 0,
+  "requirements": {
+    "hero": "pass",
+    "profile": "pass",
+    "experience_education": "pass",
+    "skills": "pass",
+    "portfolio": "pass",
+    "contact": "pass",
+    "printable_cv": "pass",
+    "seo_accessibility": "pass",
+    "runnable": "pass"
+  },
+  "tests": [
+    {
+      "name": "suite DOM jsdom (28 checks)",
+      "command": "node tests/qa-dom.js",
+      "status": "pass",
+      "evidence": "evidence/dom-tests.log"
+    },
+    {
+      "name": "contraste WCAG (6 parejas del CSS)",
+      "command": null,
+      "status": "pass",
+      "evidence": "docs/INFORME_EJECUCION.md"
+    },
+    {
+      "name": "inspección visual 1440px / 390px / 320px / diálogo / impresión",
+      "command": null,
+      "status": "pass",
+      "evidence": "evidence/desktop-1440x900.png"
+    }
+  ],
+  "evidence": [
+    "evidence/desktop-1440x900.png",
+    "evidence/mobile-390x844.png",
+    "evidence/desktop-full.png",
+    "evidence/print-evidence.png",
+    "evidence/dialogo-detalle.png",
+    "evidence/mobile-menu-abierto.png",
+    "evidence/mobile-320px.png",
+    "evidence/dom-tests.log"
+  ],
+  "known_issues": [
+    "Chrome no arranca en el sandbox e geckodriver no está disponible: sin clics reales automatizados; interacciones probadas en DOM real (jsdom) + revisión visual.",
+    "Recorrido manual de teclado y PDF impreso real pendientes; vista print verificada por emulación fiel de @media print.",
+    "Imágenes auténticas suman ~8 MB; mitigado con loading=lazy."
+  ]
+}
